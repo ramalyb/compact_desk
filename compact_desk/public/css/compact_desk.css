@@ -9,6 +9,7 @@
     --cd-control-height: 28px;
     --cd-label-width: 35%;
     --cd-section-padding: 10px;
+    --cd-row-height: 32px;
 }
 
 /* ---------- Smaller font in forms ---------- */
@@ -21,6 +22,8 @@ body.cd-compact .form-layout .checkbox label,
 body.cd-compact .form-layout .ql-editor,
 body.cd-compact .form-layout .grid-heading-row,
 body.cd-compact .form-layout .grid-body,
+body.cd-compact .form-layout .grid-body .data-row,
+body.cd-compact .form-layout .grid-heading-row .data-row,
 body.cd-compact .form-layout .awesomplete ul li {
     font-size: var(--cd-font-size);
 }
@@ -60,6 +63,33 @@ body.cd-compact .form-layout .like-disabled-input {
 
 body.cd-compact .form-layout .control-input .select-icon {
     top: calc((var(--cd-control-height) - 12px) / 2);
+}
+
+/* ---------- Child tables: lower rows ---------- */
+body.cd-compact .form-layout .form-grid {
+    --grid-padding: calc((var(--cd-row-height) - 18px) / 2) 8px;
+}
+
+body.cd-compact .form-layout .grid-heading-row {
+    height: var(--cd-row-height);
+}
+
+body.cd-compact .form-layout .grid-heading-row .grid-static-col,
+body.cd-compact .form-layout .grid-heading-row .row-check,
+body.cd-compact .form-layout .grid-heading-row .row-index,
+body.cd-compact .form-layout .grid-body .grid-static-col,
+body.cd-compact .form-layout .grid-body .row-check,
+body.cd-compact .form-layout .grid-body .row-index {
+    height: var(--cd-row-height);
+}
+
+body.cd-compact .form-layout .grid-body .editable-row input.form-control,
+body.cd-compact .form-layout .grid-body .editable-row select.form-control {
+    height: var(--cd-row-height);
+}
+
+body.cd-compact .form-layout .grid-empty {
+    height: calc(var(--cd-row-height) + 8px);
 }
 
 /* ---------- Labels beside fields (desktop only) ---------- */

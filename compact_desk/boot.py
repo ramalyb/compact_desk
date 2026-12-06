@@ -11,6 +11,7 @@ INT_DEFAULTS = {
     "control_height": 28,    # px height of inputs
     "label_width": 35,       # % of the column used by the label
     "section_padding": 10,   # px top/bottom padding of each section
+    "row_height": 32,        # px height of child table rows
 }
 
 

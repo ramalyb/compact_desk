@@ -34,6 +34,17 @@
     --cdt-btn-text: #0064d9;
     --cdt-btn-border: #bcc3ca;
     --cdt-btn-radius: 8px;
+    --cdt-table-radius: 8px;
+    --cdt-table-border: #e5e5e5;
+    --cdt-table-head-text: #1d2d3e;
+    --cdt-table-head-line: #a8b2bd;
+    --cdt-row-hover: #eaecee;
+    --cdt-row-selected: #ebf8ff;
+    --cdt-sidebar-bg: #ffffff;
+    --cdt-nav-text: #1d2d3e;
+    --cdt-nav-active-bg: #ebf8ff;
+    --cdt-nav-active-text: #0064d9;
+    --cdt-nav-indicator: 0px;
 }
 
 [data-theme="light"] body.cd-theme-quartz {
@@ -64,6 +75,17 @@
     --cdt-btn-text: #0a6ed1;
     --cdt-btn-border: #0a6ed1;
     --cdt-btn-radius: 4px;
+    --cdt-table-radius: 0px;
+    --cdt-table-border: #e5e5e5;
+    --cdt-table-head-text: #32363a;
+    --cdt-table-head-line: #d9d9d9;
+    --cdt-row-hover: #f5f5f5;
+    --cdt-row-selected: #e5f0fa;
+    --cdt-sidebar-bg: #ffffff;
+    --cdt-nav-text: #32363a;
+    --cdt-nav-active-bg: #e5f0fa;
+    --cdt-nav-active-text: #0854a0;
+    --cdt-nav-indicator: 3px;
 }
 
 /* ---------- Map onto Frappe's own variables ---------- */
@@ -246,21 +268,63 @@
     border-color: var(--cdt-brand);
 }
 
-/* ---------- Child tables ---------- */
-[data-theme="light"] body.cd-theme .form-layout .form-grid {
-    border-color: var(--cdt-divider);
-    border-radius: var(--cdt-input-radius);
+/* ---------- Child tables (Fiori table style) ---------- */
+[data-theme="light"] body.cd-theme .form-grid {
+    --table-border-color: var(--cdt-table-border);
+    --radius-md: var(--cdt-table-radius);
+    --radius: var(--cdt-table-radius);
+    background-color: var(--cdt-card-bg);
+    border-color: var(--cdt-table-border);
 }
 
-[data-theme="light"] body.cd-theme .form-layout .grid-heading-row {
-    background: var(--cdt-table-head-bg);
-    color: var(--cdt-label);
+/* Header row */
+[data-theme="light"] body.cd-theme .form-grid .grid-heading-row {
+    border-bottom: 1px solid var(--cdt-table-head-line);
+}
+
+[data-theme="light"] body.cd-theme .form-grid .grid-heading-row .grid-row,
+[data-theme="light"] body.cd-theme .form-grid .grid-heading-row .grid-static-col,
+[data-theme="light"] body.cd-theme .form-grid .grid-heading-row .row-check,
+[data-theme="light"] body.cd-theme .form-grid .grid-heading-row .row-index,
+[data-theme="light"] body.cd-theme .form-grid .grid-heading-row .col {
+    background-color: var(--cdt-table-head-bg);
+    color: var(--cdt-table-head-text);
     font-weight: 700;
 }
 
-[data-theme="light"] body.cd-theme .form-layout .grid-row,
-[data-theme="light"] body.cd-theme .form-layout .grid-heading-row .grid-row {
-    border-color: var(--cdt-divider);
+[data-theme="light"] body.cd-theme .form-grid .grid-heading-row .static-area.reqd::after {
+    color: var(--cdt-required);
+}
+
+/* Body rows */
+[data-theme="light"] body.cd-theme .form-grid .grid-body .data-row {
+    color: var(--cdt-text);
+}
+
+[data-theme="light"] body.cd-theme .form-grid .grid-body .row-index {
+    color: var(--cdt-label);
+}
+
+[data-theme="light"] body.cd-theme .form-grid .grid-body .grid-static-col a {
+    color: var(--cdt-brand);
+}
+
+/* Hover */
+[data-theme="light"] body.cd-theme .form-grid .grid-body .grid-row:not(.grid-row-open) .data-row:not(.editable-row):hover .grid-static-col,
+[data-theme="light"] body.cd-theme .form-grid .grid-body .grid-row:not(.grid-row-open) .data-row:not(.editable-row):hover .row-check,
+[data-theme="light"] body.cd-theme .form-grid .grid-body .grid-row:not(.grid-row-open) .data-row:not(.editable-row):hover .row-index,
+[data-theme="light"] body.cd-theme .form-grid .grid-body .grid-row:not(.grid-row-open) .data-row:not(.editable-row):hover .col:last-child {
+    background-color: var(--cdt-row-hover);
+}
+
+/* Ticked (selected) rows */
+[data-theme="light"] body.cd-theme .form-grid .grid-body .grid-row:has(.grid-row-check:checked) .data-row > * {
+    background-color: var(--cdt-row-selected);
+}
+
+[data-theme="light"] body.cd-theme .form-grid .grid-row-check:checked {
+    background-color: var(--cdt-brand);
+    border-color: var(--cdt-brand);
 }
 
 /* ---------- Buttons ---------- */
@@ -294,4 +358,57 @@
 [data-theme="light"] body.cd-theme .btn-secondary:hover {
     background-color: var(--cdt-page-bg);
     color: var(--cdt-btn-text);
+}
+
+/* ---------- Sidebar (Fiori side navigation style) ---------- */
+[data-theme="light"] body.cd-theme {
+    --desk-sidebar-bg: var(--cdt-sidebar-bg);
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar,
+[data-theme="light"] body.cd-theme .desk-sidebar {
+    background: var(--cdt-sidebar-bg);
+    border-right: 1px solid var(--cdt-divider);
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar .standard-sidebar-item .item-anchor,
+[data-theme="light"] body.cd-theme .desk-sidebar .standard-sidebar-item .item-anchor {
+    color: var(--cdt-nav-text);
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar .section-break,
+[data-theme="light"] body.cd-theme .body-sidebar .section-break .sidebar-item-label {
+    color: var(--cdt-label) !important;
+    font-weight: 700;
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar .standard-sidebar-item:not(.active-sidebar):has(a:not(.section-break)):hover,
+[data-theme="light"] body.cd-theme .desk-sidebar .standard-sidebar-item:not(.selected):hover {
+    background: var(--cdt-row-hover);
+    border-radius: var(--cdt-input-radius);
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar .standard-sidebar-item.active-sidebar,
+[data-theme="light"] body.cd-theme .desk-sidebar .standard-sidebar-item.selected {
+    background: var(--cdt-nav-active-bg);
+    box-shadow: inset var(--cdt-nav-indicator) 0 0 0 var(--cdt-nav-active-text);
+    border-radius: var(--cdt-input-radius);
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar .standard-sidebar-item.active-sidebar .item-anchor,
+[data-theme="light"] body.cd-theme .desk-sidebar .standard-sidebar-item.selected .item-anchor {
+    color: var(--cdt-nav-active-text);
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar .standard-sidebar-item.active-sidebar .sidebar-item-label,
+[data-theme="light"] body.cd-theme .desk-sidebar .standard-sidebar-item.selected .sidebar-item-label {
+    font-weight: 700;
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar .indent + .nested-container {
+    border-left-color: var(--cdt-divider);
+}
+
+[data-theme="light"] body.cd-theme .body-sidebar .divider {
+    border-top-color: var(--cdt-divider);
 }

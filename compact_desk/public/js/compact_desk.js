@@ -17,6 +17,7 @@
         root.setProperty("--cd-control-height", s.control_height + "px");
         root.setProperty("--cd-label-width", s.label_width + "%");
         root.setProperty("--cd-section-padding", s.section_padding + "px");
+        root.setProperty("--cd-row-height", s.row_height + "px");
 
         document.body.classList.add("cd-compact");
         if (s.inline_labels) document.body.classList.add("cd-inline");

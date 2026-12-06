@@ -14,7 +14,8 @@
   "control_height",
   "column_break_1",
   "label_width",
-  "section_padding"
+  "section_padding",
+  "row_height"
  ],
  "fields": [
   {
@@ -81,11 +82,18 @@
    "fieldname": "section_padding",
    "fieldtype": "Int",
    "label": "Section Padding (px)"
+  },
+  {
+   "default": "32",
+   "fieldname": "row_height",
+   "fieldtype": "Int",
+   "label": "Table Row Height (px)",
+   "description": "Child tables such as Items. Frappe default is about 38"
   }
  ],
  "issingle": 1,
  "links": [],
- "modified": "2026-12-06 08:20:00.000000",
+ "modified": "2026-12-06 10:50:00.000000",
  "modified_by": "Administrator",
  "module": "Compact Desk",
  "name": "Compact Desk Settings",

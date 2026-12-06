@@ -237,7 +237,6 @@ body.cd-on {
     --btn-primary: var(--cdt-brand);
     --bg-color: var(--cdt-page-bg);
     --fg-color: var(--cdt-card-bg);
-    --navbar-bg: var(--cdt-shell-bg);
     --text-color: var(--cdt-text);
     --heading-color: var(--cdt-text);
     --text-muted: var(--cdt-label);
@@ -259,6 +258,7 @@ body.cd-on .ql-editor {
 
 /* ---------- Shell bar (top navbar) ---------- */
 body.cd-on .navbar {
+    --navbar-bg: var(--cdt-shell-bg);
     background: var(--cdt-shell-bg) !important;
     border-bottom: 1px solid var(--cdt-shell-border);
     box-shadow: 0 2px 4px rgba(34, 53, 72, 0.08);
@@ -284,6 +284,35 @@ body.cd-on .navbar .search-bar input {
 body.cd-on .navbar .search-bar input::placeholder {
     color: var(--cdt-search-text);
     opacity: 0.7;
+}
+
+/* ---------- Page header (title bar above the form) ----------
+   Kept light with dark text in every theme, so the title, breadcrumbs,
+   status badge and buttons stay readable. Placed after the top-bar rules
+   so it wins if a Frappe version gives the header a navbar class or
+   colours it with --navbar-bg. */
+body.cd-on .page-head,
+body.cd-on .page-head.navbar,
+body.cd-on .navbar:has(.page-head) {
+    --navbar-bg: var(--cdt-page-bg);
+    background: var(--cdt-page-bg) !important;
+    border-bottom: 1px solid var(--cdt-divider);
+    box-shadow: none;
+    --icon-stroke: var(--cdt-text);
+}
+
+body.cd-on .page-head .title-text,
+body.cd-on .page-head .title-area,
+body.cd-on .page-head .page-title,
+body.cd-on .page-head .es-breadcrumbs,
+body.cd-on .page-head .es-breadcrumbs a,
+body.cd-on .page-head .navbar-breadcrumbs a,
+body.cd-on .page-head .page-back-button {
+    color: var(--cdt-text) !important;
+}
+
+body.cd-on .page-head .title-text {
+    font-weight: 700;
 }
 
 /* ---------- Page and form card ---------- */

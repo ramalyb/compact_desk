@@ -80,7 +80,20 @@ body.cd-compact .form-layout .grid-heading-row .row-index,
 body.cd-compact .form-layout .grid-body .grid-static-col,
 body.cd-compact .form-layout .grid-body .row-check,
 body.cd-compact .form-layout .grid-body .row-index {
-    height: var(--cd-row-height);
+    height: var(--cd-row-height) !important;
+    min-height: 0 !important;
+    max-height: none;
+}
+
+body.cd-compact .form-layout .grid-body .data-row:not(.editable-row) .grid-static-col,
+body.cd-compact .form-layout .grid-body .data-row:not(.editable-row) .row-check,
+body.cd-compact .form-layout .grid-body .data-row:not(.editable-row) .row-index {
+    padding-top: calc((var(--cd-row-height) - 18px) / 2) !important;
+    padding-bottom: calc((var(--cd-row-height) - 18px) / 2) !important;
+}
+
+body.cd-compact .form-layout .grid-body .data-row:not(.editable-row) .static-area {
+    line-height: 18px;
 }
 
 body.cd-compact .form-layout .grid-body .editable-row input.form-control,

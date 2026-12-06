@@ -1,0 +1,297 @@
+/* ===== Compact Desk: Fiori-style themes =====
+   Active when body has .cd-theme + .cd-theme-<name> (set by compact_desk.js)
+   and only in Frappe's light mode. Dark mode is left untouched.
+
+   Font: SAP's "72" typeface is used only if it is already installed on
+   the user's computer; otherwise Arial/Helvetica (SAP's own fallback). */
+
+/* ---------- Palettes ---------- */
+[data-theme="light"] body.cd-theme-horizon {
+    --cdt-font: "72", "72full", Arial, Helvetica, sans-serif;
+    --cdt-brand: #0070f2;
+    --cdt-brand-hover: #0064d9;
+    --cdt-shell-bg: #ffffff;
+    --cdt-shell-text: #1d2d3e;
+    --cdt-shell-border: #d9d9d9;
+    --cdt-search-bg: #eff1f2;
+    --cdt-search-text: #1d2d3e;
+    --cdt-page-bg: #f5f6f7;
+    --cdt-card-bg: #ffffff;
+    --cdt-card-radius: 12px;
+    --cdt-card-shadow: 0 0 0.125rem rgba(34, 53, 72, 0.15), 0 0.125rem 0.5rem rgba(34, 53, 72, 0.15);
+    --cdt-text: #1d2d3e;
+    --cdt-label: #556b82;
+    --cdt-input-bg: #ffffff;
+    --cdt-input-border: #556b81;
+    --cdt-input-hover: #0064d9;
+    --cdt-input-radius: 4px;
+    --cdt-readonly-bg: #eff1f2;
+    --cdt-focus-outline: 2px solid #0032a5;
+    --cdt-required: #aa0808;
+    --cdt-divider: #e5e5e5;
+    --cdt-table-head-bg: #f5f6f7;
+    --cdt-btn-bg: #ffffff;
+    --cdt-btn-text: #0064d9;
+    --cdt-btn-border: #bcc3ca;
+    --cdt-btn-radius: 8px;
+}
+
+[data-theme="light"] body.cd-theme-quartz {
+    --cdt-font: "72", "72full", Arial, Helvetica, sans-serif;
+    --cdt-brand: #0a6ed1;
+    --cdt-brand-hover: #0854a0;
+    --cdt-shell-bg: #354a5f;
+    --cdt-shell-text: #ffffff;
+    --cdt-shell-border: #354a5f;
+    --cdt-search-bg: rgba(255, 255, 255, 0.14);
+    --cdt-search-text: #ffffff;
+    --cdt-page-bg: #f7f7f7;
+    --cdt-card-bg: #ffffff;
+    --cdt-card-radius: 4px;
+    --cdt-card-shadow: 0 0 0 0.0625rem rgba(0, 0, 0, 0.15);
+    --cdt-text: #32363a;
+    --cdt-label: #6a6d70;
+    --cdt-input-bg: #ffffff;
+    --cdt-input-border: #89919a;
+    --cdt-input-hover: #0854a0;
+    --cdt-input-radius: 2px;
+    --cdt-readonly-bg: #f2f2f2;
+    --cdt-focus-outline: 1px dotted #32363a;
+    --cdt-required: #bb0000;
+    --cdt-divider: #d9d9d9;
+    --cdt-table-head-bg: #f2f2f2;
+    --cdt-btn-bg: #ffffff;
+    --cdt-btn-text: #0a6ed1;
+    --cdt-btn-border: #0a6ed1;
+    --cdt-btn-radius: 4px;
+}
+
+/* ---------- Map onto Frappe's own variables ---------- */
+[data-theme="light"] body.cd-theme {
+    --font-stack: var(--cdt-font);
+    --primary: var(--cdt-brand);
+    --primary-color: var(--cdt-brand);
+    --btn-primary: var(--cdt-brand);
+    --bg-color: var(--cdt-page-bg);
+    --fg-color: var(--cdt-card-bg);
+    --navbar-bg: var(--cdt-shell-bg);
+    --text-color: var(--cdt-text);
+    --heading-color: var(--cdt-text);
+    --text-muted: var(--cdt-label);
+    --control-bg: var(--cdt-input-bg);
+    --border-color: var(--cdt-divider);
+
+    font-family: var(--cdt-font);
+    color: var(--cdt-text);
+    background-color: var(--cdt-page-bg);
+}
+
+[data-theme="light"] body.cd-theme input,
+[data-theme="light"] body.cd-theme select,
+[data-theme="light"] body.cd-theme textarea,
+[data-theme="light"] body.cd-theme button,
+[data-theme="light"] body.cd-theme .ql-editor {
+    font-family: var(--cdt-font);
+}
+
+/* ---------- Shell bar (top navbar) ---------- */
+[data-theme="light"] body.cd-theme .navbar {
+    background: var(--cdt-shell-bg) !important;
+    border-bottom: 1px solid var(--cdt-shell-border);
+    box-shadow: 0 2px 4px rgba(34, 53, 72, 0.08);
+    --icon-stroke: var(--cdt-shell-text);
+}
+
+[data-theme="light"] body.cd-theme .navbar .navbar-brand,
+[data-theme="light"] body.cd-theme .navbar .nav-link,
+[data-theme="light"] body.cd-theme .navbar .dropdown-toggle,
+[data-theme="light"] body.cd-theme .navbar .navbar-breadcrumbs a,
+[data-theme="light"] body.cd-theme .navbar .navbar-breadcrumbs li::before {
+    color: var(--cdt-shell-text) !important;
+}
+
+[data-theme="light"] body.cd-theme .navbar .search-bar .form-control,
+[data-theme="light"] body.cd-theme .navbar .search-bar input {
+    background: var(--cdt-search-bg);
+    color: var(--cdt-search-text);
+    border: none;
+    border-radius: 18px;
+}
+
+[data-theme="light"] body.cd-theme .navbar .search-bar input::placeholder {
+    color: var(--cdt-search-text);
+    opacity: 0.7;
+}
+
+/* ---------- Page and form card ---------- */
+[data-theme="light"] body.cd-theme .page-container,
+[data-theme="light"] body.cd-theme .page-head,
+[data-theme="light"] body.cd-theme .layout-main {
+    background-color: var(--cdt-page-bg);
+}
+
+[data-theme="light"] body.cd-theme .page-head .title-text {
+    color: var(--cdt-text);
+    font-weight: 700;
+}
+
+[data-theme="light"] body.cd-theme .layout-main-section,
+[data-theme="light"] body.cd-theme .form-page {
+    background: var(--cdt-card-bg);
+    border: none;
+    border-radius: var(--cdt-card-radius);
+    box-shadow: var(--cdt-card-shadow);
+}
+
+/* ---------- Tabs (Fiori icon tab bar style) ---------- */
+[data-theme="light"] body.cd-theme .form-tabs-list {
+    background: var(--cdt-card-bg);
+    border-bottom: 1px solid var(--cdt-divider);
+    border-radius: var(--cdt-card-radius) var(--cdt-card-radius) 0 0;
+}
+
+[data-theme="light"] body.cd-theme .form-tabs .nav-link {
+    color: var(--cdt-text);
+    border-bottom: 3px solid transparent;
+}
+
+[data-theme="light"] body.cd-theme .form-tabs .nav-link:hover {
+    color: var(--cdt-brand);
+}
+
+[data-theme="light"] body.cd-theme .form-tabs .nav-link.active {
+    color: var(--cdt-brand);
+    font-weight: 700;
+    border-bottom: 3px solid var(--cdt-brand);
+}
+
+/* ---------- Sections ---------- */
+[data-theme="light"] body.cd-theme .form-section {
+    border-top-color: var(--cdt-divider);
+}
+
+[data-theme="light"] body.cd-theme .form-section .section-head {
+    color: var(--cdt-text);
+    font-weight: 700;
+    font-size: calc(var(--cd-font-size, 13px) + 3px);
+}
+
+/* ---------- Labels ---------- */
+[data-theme="light"] body.cd-theme .form-layout .control-label,
+[data-theme="light"] body.cd-theme .form-layout .checkbox label {
+    color: var(--cdt-label);
+    font-weight: 400;
+}
+
+[data-theme="light"] body.cd-theme .form-layout .control-label.reqd::after {
+    color: var(--cdt-required);
+}
+
+/* ---------- Input fields ---------- */
+[data-theme="light"] body.cd-theme .form-layout .form-control {
+    background-color: var(--cdt-input-bg);
+    color: var(--cdt-text);
+    border: 1px solid var(--cdt-input-border);
+    border-radius: var(--cdt-input-radius);
+    box-shadow: none;
+}
+
+[data-theme="light"] body.cd-theme .form-layout .form-control:hover {
+    border-color: var(--cdt-input-hover);
+}
+
+[data-theme="light"] body.cd-theme .form-layout .form-control:focus {
+    border-color: var(--cdt-brand);
+    outline: var(--cdt-focus-outline);
+    outline-offset: 1px;
+    box-shadow: none;
+}
+
+/* Read-only / display values */
+[data-theme="light"] body.cd-theme .form-layout .like-disabled-input,
+[data-theme="light"] body.cd-theme .form-layout .form-control[disabled],
+[data-theme="light"] body.cd-theme .form-layout .form-control[readonly] {
+    background-color: var(--cdt-readonly-bg);
+    color: var(--cdt-text);
+    border: 1px solid transparent;
+    border-radius: var(--cdt-input-radius);
+}
+
+[data-theme="light"] body.cd-theme .form-layout .control-value a,
+[data-theme="light"] body.cd-theme .form-layout .like-disabled-input a {
+    color: var(--cdt-brand);
+}
+
+/* Text editor */
+[data-theme="light"] body.cd-theme .form-layout .ql-toolbar.ql-snow {
+    border-color: var(--cdt-input-border);
+    border-radius: var(--cdt-input-radius) var(--cdt-input-radius) 0 0;
+    background: var(--cdt-page-bg);
+}
+
+[data-theme="light"] body.cd-theme .form-layout .ql-container.ql-snow {
+    border-color: var(--cdt-input-border);
+    border-radius: 0 0 var(--cdt-input-radius) var(--cdt-input-radius);
+    background: var(--cdt-input-bg);
+}
+
+/* Checkboxes */
+[data-theme="light"] body.cd-theme .form-layout input[type="checkbox"] {
+    accent-color: var(--cdt-brand);
+    border-color: var(--cdt-input-border);
+}
+
+[data-theme="light"] body.cd-theme .form-layout input[type="checkbox"]:checked {
+    background-color: var(--cdt-brand);
+    border-color: var(--cdt-brand);
+}
+
+/* ---------- Child tables ---------- */
+[data-theme="light"] body.cd-theme .form-layout .form-grid {
+    border-color: var(--cdt-divider);
+    border-radius: var(--cdt-input-radius);
+}
+
+[data-theme="light"] body.cd-theme .form-layout .grid-heading-row {
+    background: var(--cdt-table-head-bg);
+    color: var(--cdt-label);
+    font-weight: 700;
+}
+
+[data-theme="light"] body.cd-theme .form-layout .grid-row,
+[data-theme="light"] body.cd-theme .form-layout .grid-heading-row .grid-row {
+    border-color: var(--cdt-divider);
+}
+
+/* ---------- Buttons ---------- */
+[data-theme="light"] body.cd-theme .btn {
+    border-radius: var(--cdt-btn-radius);
+    font-family: var(--cdt-font);
+}
+
+[data-theme="light"] body.cd-theme .btn-primary {
+    background-color: var(--cdt-brand);
+    border: 1px solid var(--cdt-brand);
+    color: #ffffff;
+}
+
+[data-theme="light"] body.cd-theme .btn-primary:hover,
+[data-theme="light"] body.cd-theme .btn-primary:focus {
+    background-color: var(--cdt-brand-hover);
+    border-color: var(--cdt-brand-hover);
+    color: #ffffff;
+}
+
+[data-theme="light"] body.cd-theme .btn-default,
+[data-theme="light"] body.cd-theme .btn-secondary {
+    background-color: var(--cdt-btn-bg);
+    border: 1px solid var(--cdt-btn-border);
+    color: var(--cdt-btn-text);
+    --icon-stroke: var(--cdt-btn-text);
+}
+
+[data-theme="light"] body.cd-theme .btn-default:hover,
+[data-theme="light"] body.cd-theme .btn-secondary:hover {
+    background-color: var(--cdt-page-bg);
+    color: var(--cdt-btn-text);
+}

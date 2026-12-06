@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "creation": "2026-12-06 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "inline_labels",
+  "column_break_theme",
+  "theme",
+  "sizes_section",
+  "font_size",
+  "field_gap",
+  "control_height",
+  "column_break_1",
+  "label_width",
+  "section_padding"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable Compact Layout"
+  },
+  {
+   "default": "1",
+   "fieldname": "inline_labels",
+   "fieldtype": "Check",
+   "label": "Show Labels Beside Fields",
+   "description": "Desktop screens only. Large fields (Text Editor, tables, images) keep labels on top."
+  },
+  {
+   "fieldname": "column_break_theme",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Horizon",
+   "fieldname": "theme",
+   "fieldtype": "Select",
+   "label": "Colour Theme",
+   "options": "Standard\nHorizon\nQuartz Light",
+   "description": "Horizon: current SAP Fiori look (white top bar, blue accents). Quartz Light: earlier Fiori 3 look (dark slate top bar). Standard: normal ERPNext colours. Light mode only."
+  },
+  {
+   "fieldname": "sizes_section",
+   "fieldtype": "Section Break",
+   "label": "Sizes"
+  },
+  {
+   "default": "12",
+   "fieldname": "font_size",
+   "fieldtype": "Int",
+   "label": "Font Size (px)",
+   "description": "Frappe default is about 13"
+  },
+  {
+   "default": "4",
+   "fieldname": "field_gap",
+   "fieldtype": "Int",
+   "label": "Gap Between Fields (px)"
+  },
+  {
+   "default": "28",
+   "fieldname": "control_height",
+   "fieldtype": "Int",
+   "label": "Field Height (px)"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "35",
+   "fieldname": "label_width",
+   "fieldtype": "Int",
+   "label": "Label Width (% of column)"
+  },
+  {
+   "default": "10",
+   "fieldname": "section_padding",
+   "fieldtype": "Int",
+   "label": "Section Padding (px)"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-06 08:20:00.000000",
+ "modified_by": "Administrator",
+ "module": "Compact Desk",
+ "name": "Compact Desk Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

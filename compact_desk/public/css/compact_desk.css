@@ -1,0 +1,99 @@
+/* ===== Compact Desk =====
+   Active only when body has .cd-compact (set by compact_desk.js
+   when "Compact Desk Settings" is enabled). Values come from CSS
+   variables so they can be changed from the settings page. */
+
+:root {
+    --cd-font-size: 12px;
+    --cd-gap: 4px;
+    --cd-control-height: 28px;
+    --cd-label-width: 35%;
+    --cd-section-padding: 10px;
+}
+
+/* ---------- Smaller font in forms ---------- */
+body.cd-compact .form-layout .control-label,
+body.cd-compact .form-layout .form-control,
+body.cd-compact .form-layout .control-value,
+body.cd-compact .form-layout .like-disabled-input,
+body.cd-compact .form-layout .help-box,
+body.cd-compact .form-layout .checkbox label,
+body.cd-compact .form-layout .ql-editor,
+body.cd-compact .form-layout .grid-heading-row,
+body.cd-compact .form-layout .grid-body,
+body.cd-compact .form-layout .awesomplete ul li {
+    font-size: var(--cd-font-size);
+}
+
+/* ---------- Tighter spacing ---------- */
+body.cd-compact .form-layout .form-group {
+    margin-bottom: var(--cd-gap);
+}
+
+body.cd-compact .form-layout .frappe-control[data-fieldtype="Check"] .checkbox {
+    margin-top: 0;
+    margin-bottom: var(--cd-gap);
+}
+
+body.cd-compact .form-layout .form-section {
+    padding-top: var(--cd-section-padding);
+    padding-bottom: var(--cd-section-padding);
+}
+
+body.cd-compact .form-layout .form-section .section-head {
+    margin-bottom: var(--cd-section-padding);
+}
+
+/* ---------- Lower input height ---------- */
+body.cd-compact .form-layout input.form-control,
+body.cd-compact .form-layout select.form-control {
+    height: var(--cd-control-height);
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+body.cd-compact .form-layout .like-disabled-input {
+    min-height: var(--cd-control-height);
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+body.cd-compact .form-layout .control-input .select-icon {
+    top: calc((var(--cd-control-height) - 12px) / 2);
+}
+
+/* ---------- Labels beside fields (desktop only) ---------- */
+@media (min-width: 768px) {
+    body.cd-inline .form-layout .form-column > form > .frappe-control:is(
+        [data-fieldtype="Data"], [data-fieldtype="Link"], [data-fieldtype="Select"],
+        [data-fieldtype="Int"], [data-fieldtype="Float"], [data-fieldtype="Currency"],
+        [data-fieldtype="Percent"], [data-fieldtype="Date"], [data-fieldtype="Datetime"],
+        [data-fieldtype="Time"], [data-fieldtype="Read Only"], [data-fieldtype="Dynamic Link"],
+        [data-fieldtype="Duration"], [data-fieldtype="Password"], [data-fieldtype="Phone"],
+        [data-fieldtype="Autocomplete"]
+    ) .form-group {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    body.cd-inline .form-layout .form-column > form > .frappe-control .form-group > .clearfix {
+        flex: 0 0 var(--cd-label-width);
+        max-width: var(--cd-label-width);
+        padding-right: 10px;
+    }
+
+    body.cd-inline .form-layout .form-column > form > .frappe-control .form-group > .clearfix .control-label {
+        margin-bottom: 0;
+    }
+
+    body.cd-inline .form-layout .form-column > form > .frappe-control .form-group > .control-input-wrapper {
+        flex: 1;
+        min-width: 0;
+    }
+
+    body.cd-inline .form-layout .form-column > form > .frappe-control .form-group > .help-box {
+        flex-basis: 100%;
+        margin-left: var(--cd-label-width);
+    }
+}

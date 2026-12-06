@@ -217,6 +217,8 @@ body.cd-compact .form-links .form-link-title {
 }
 
 body.cd-compact .form-links .document-link {
+    justify-content: flex-start;
+    gap: 6px;
     border: 0;
     background-color: transparent;
     box-shadow: none;
@@ -237,6 +239,7 @@ body.cd-compact .form-links .document-link .report-link-badge {
 }
 
 body.cd-compact .form-links .document-link .btn-new {
+    margin-left: auto;
     background: transparent;
     border: 0;
     box-shadow: none;
@@ -246,4 +249,41 @@ body.cd-compact .form-links .document-link .btn-new {
 
 body.cd-compact .form-links .document-link:hover .btn-new {
     opacity: 1;
+}
+
+/* Counts in the Connections tab: total as a pill, open/unpaid as a second pill */
+body.cd-compact .form-links .document-link .document-link-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+body.cd-compact .form-links .document-link .document-link-badge .count,
+body.cd-compact .form-links .document-link .open-notification {
+    display: inline-flex;
+    align-items: center;
+    min-width: 18px;
+    height: 18px;
+    justify-content: center;
+    padding: 0 6px;
+    margin: 0;
+    border-radius: 9px;
+    font-size: calc(var(--cd-font-size) - 1px);
+    font-weight: 700;
+    line-height: 1;
+}
+
+body.cd-compact .form-links .document-link .document-link-badge .count.hidden,
+body.cd-compact .form-links .document-link .open-notification.hidden {
+    display: none;
+}
+
+body.cd-compact .form-links .document-link .open-notification {
+    margin-left: 0;
+}
+
+body.cd-compact .form-links .document-link .open-notification::after {
+    content: "open";
+    font-weight: 600;
+    margin-left: 4px;
 }

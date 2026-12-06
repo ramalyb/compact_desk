@@ -788,7 +788,16 @@ body.cd-on .form-links .document-link .btn-new {
     color: var(--cdt-brand);
 }
 
-body.cd-on .form-links .document-link .count {
-    background-color: var(--cdt-info-bg);
-    color: var(--cdt-info-fg);
+body.cd-on .form-links .document-link .document-link-badge .count {
+    background-color: var(--cdt-brand);
+    color: var(--cdt-on-brand);
+}
+
+body.cd-on .form-links .document-link .open-notification {
+    background-color: var(--cdt-crit-fg);
+    color: var(--cdt-crit-bg);
+}
+
+body.cd-on .form-links .document-link .open-notification:hover {
+    filter: brightness(0.92);
 }

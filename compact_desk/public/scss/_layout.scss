@@ -181,3 +181,69 @@ body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .form
     padding-left: 0;
     color: var(--cdt-text, var(--text-color));
 }
+
+/* ---------- Page title (e.g. "Sales Order / SO-2600245") ---------- */
+body.cd-compact .page-head .es-breadcrumbs {
+    --text-lg: calc(var(--cd-font-size) + 3px);
+    --text-base: calc(var(--cd-font-size) + 1px);
+}
+
+body.cd-compact .page-head .title-text {
+    font-size: calc(var(--cd-font-size) + 3px);
+}
+
+body.cd-compact .page-head .indicator-pill,
+body.cd-compact .page-head .es-badge {
+    font-size: calc(var(--cd-font-size) - 1px);
+}
+
+/* ---------- Form tabs (Details, Address & Contact, ...) ---------- */
+body.cd-compact .form-tabs-list .form-tabs .nav-item,
+body.cd-compact .form-tabs-list .form-tabs .nav-link {
+    font-size: calc(var(--cd-font-size) + 1px);
+}
+
+body.cd-compact .form-tabs-list .form-tabs .nav-link {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+/* ---------- Connections tab: plain list instead of boxes ---------- */
+body.cd-compact .form-links .form-link-title {
+    font-size: var(--cd-font-size);
+    font-weight: 700;
+    margin-top: var(--cd-section-padding);
+    margin-bottom: 4px;
+}
+
+body.cd-compact .form-links .document-link {
+    border: 0;
+    background-color: transparent;
+    box-shadow: none;
+    border-radius: 4px;
+    padding: 1px 4px 1px 0;
+    margin-bottom: 0;
+}
+
+body.cd-compact .form-links .document-link:hover {
+    border-color: transparent;
+    background-color: var(--cdt-row-hover, var(--subtle-fg));
+}
+
+body.cd-compact .form-links .document-link .document-link-badge,
+body.cd-compact .form-links .document-link .report-link-badge {
+    font-size: var(--cd-font-size);
+    padding: 3px 4px;
+}
+
+body.cd-compact .form-links .document-link .btn-new {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding: 2px;
+    opacity: 0.55;
+}
+
+body.cd-compact .form-links .document-link:hover .btn-new {
+    opacity: 1;
+}

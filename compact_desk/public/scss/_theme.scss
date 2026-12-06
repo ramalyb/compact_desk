@@ -772,3 +772,23 @@ body.cd-on.cd-workspace .widget.links-widget-box .link-item {
 body.cd-on.cd-workspace .widget.links-widget-box .link-item:hover {
     color: var(--cdt-brand-hover);
 }
+
+/* ---------- Connections tab colours ---------- */
+body.cd-on .form-links .form-link-title {
+    color: var(--cdt-label);
+}
+
+body.cd-on .form-links .document-link .badge-link,
+body.cd-on .form-links .document-link .report-link {
+    color: var(--cdt-brand);
+}
+
+body.cd-on .form-links .document-link .btn-new {
+    --icon-stroke: var(--cdt-brand);
+    color: var(--cdt-brand);
+}
+
+body.cd-on .form-links .document-link .count {
+    background-color: var(--cdt-info-bg);
+    color: var(--cdt-info-fg);
+}

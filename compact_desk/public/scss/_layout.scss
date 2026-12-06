@@ -127,3 +127,44 @@ body.cd-compact .form-layout .grid-empty {
         margin-left: var(--cd-label-width);
     }
 }
+
+/* ---------- List view: smaller font, lower rows ---------- */
+body.cd-compact.cd-lists .frappe-list {
+    --list-row-height: var(--cd-row-height);
+}
+
+body.cd-compact.cd-lists .frappe-list .list-row,
+body.cd-compact.cd-lists .frappe-list .list-row-head,
+body.cd-compact.cd-lists .frappe-list .list-row-col,
+body.cd-compact.cd-lists .frappe-list .list-subject {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact.cd-lists .frappe-list .list-row:not(.list-row-head) .level-left {
+    padding-top: 0;
+    padding-bottom: 0;
+    min-height: var(--cd-row-height);
+}
+
+body.cd-compact.cd-lists .frappe-list .list-row:not(.list-row-head) .level-right {
+    padding-top: calc((var(--cd-row-height) - 18px) / 2);
+    padding-bottom: calc((var(--cd-row-height) - 18px) / 2);
+}
+
+/* ---------- Report view: smaller font, lower rows ---------- */
+body.cd-compact.cd-lists .datatable {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact.cd-lists .datatable .dt-row {
+    height: var(--cd-row-height);
+}
+
+/* ---------- Submitted / cancelled documents: values as plain text ---------- */
+body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .form-column > form > .frappe-control .like-disabled-input {
+    background-color: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    padding-left: 0;
+    color: var(--cdt-text, var(--text-color));
+}

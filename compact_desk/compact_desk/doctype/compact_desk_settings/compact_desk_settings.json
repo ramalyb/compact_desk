@@ -6,16 +6,27 @@
  "field_order": [
   "enabled",
   "inline_labels",
+  "plain_submitted",
   "column_break_theme",
   "theme",
+  "dark_mode",
+  "style_lists",
+  "style_workspace",
+  "custom_colours_section",
+  "custom_brand",
+  "custom_topbar",
+  "column_break_colours",
+  "custom_sidebar",
   "sizes_section",
   "font_size",
   "field_gap",
   "control_height",
+  "row_height",
   "column_break_1",
   "label_width",
   "section_padding",
-  "row_height"
+  "preview_section",
+  "preview_html"
  ],
  "fields": [
   {
@@ -26,10 +37,17 @@
   },
   {
    "default": "1",
+   "description": "Desktop screens only. Large fields (Text Editor, tables, images) keep labels on top.",
    "fieldname": "inline_labels",
    "fieldtype": "Check",
-   "label": "Show Labels Beside Fields",
-   "description": "Desktop screens only. Large fields (Text Editor, tables, images) keep labels on top."
+   "label": "Show Labels Beside Fields"
+  },
+  {
+   "default": "1",
+   "description": "Submitted and cancelled documents show values as plain text instead of grey boxes.",
+   "fieldname": "plain_submitted",
+   "fieldtype": "Check",
+   "label": "Plain Text on Submitted Documents"
   },
   {
    "fieldname": "column_break_theme",
@@ -37,11 +55,59 @@
   },
   {
    "default": "Horizon",
+   "description": "Horizon: current SAP Fiori look. Quartz Light: earlier Fiori 3 look. Custom: your own colours. Standard: normal ERPNext colours.",
    "fieldname": "theme",
    "fieldtype": "Select",
    "label": "Colour Theme",
-   "options": "Standard\nHorizon\nQuartz Light",
-   "description": "Horizon: current SAP Fiori look (white top bar, blue accents). Quartz Light: earlier Fiori 3 look (dark slate top bar). Standard: normal ERPNext colours. Light mode only."
+   "options": "Standard\nHorizon\nQuartz Light\nCustom"
+  },
+  {
+   "default": "1",
+   "fieldname": "dark_mode",
+   "fieldtype": "Check",
+   "label": "Use Theme in Dark Mode Too"
+  },
+  {
+   "default": "1",
+   "fieldname": "style_lists",
+   "fieldtype": "Check",
+   "label": "Style List and Report Views"
+  },
+  {
+   "default": "1",
+   "fieldname": "style_workspace",
+   "fieldtype": "Check",
+   "label": "Style Workspace Pages"
+  },
+  {
+   "depends_on": "eval:doc.theme==\"Custom\"",
+   "fieldname": "custom_colours_section",
+   "fieldtype": "Section Break",
+   "label": "Custom Colours"
+  },
+  {
+   "default": "#1B3A5C",
+   "description": "Buttons, links, selected tabs and highlights",
+   "fieldname": "custom_brand",
+   "fieldtype": "Color",
+   "label": "Main Colour"
+  },
+  {
+   "default": "#1B3A5C",
+   "fieldname": "custom_topbar",
+   "fieldtype": "Color",
+   "label": "Top Bar Colour"
+  },
+  {
+   "fieldname": "column_break_colours",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "#FFFFFF",
+   "description": "Text colours on the top bar and sidebar adjust automatically for dark or light backgrounds.",
+   "fieldname": "custom_sidebar",
+   "fieldtype": "Color",
+   "label": "Sidebar Colour"
   },
   {
    "fieldname": "sizes_section",
@@ -50,10 +116,10 @@
   },
   {
    "default": "12",
+   "description": "Frappe default is about 13",
    "fieldname": "font_size",
    "fieldtype": "Int",
-   "label": "Font Size (px)",
-   "description": "Frappe default is about 13"
+   "label": "Font Size (px)"
   },
   {
    "default": "4",
@@ -66,6 +132,13 @@
    "fieldname": "control_height",
    "fieldtype": "Int",
    "label": "Field Height (px)"
+  },
+  {
+   "default": "32",
+   "description": "Child tables, lists and reports. Frappe default is about 38-43",
+   "fieldname": "row_height",
+   "fieldtype": "Int",
+   "label": "Table Row Height (px)"
   },
   {
    "fieldname": "column_break_1",
@@ -84,16 +157,19 @@
    "label": "Section Padding (px)"
   },
   {
-   "default": "32",
-   "fieldname": "row_height",
-   "fieldtype": "Int",
-   "label": "Table Row Height (px)",
-   "description": "Child tables such as Items. Frappe default is about 38"
+   "fieldname": "preview_section",
+   "fieldtype": "Section Break",
+   "label": "Preview"
+  },
+  {
+   "fieldname": "preview_html",
+   "fieldtype": "HTML",
+   "options": "<div class=\"cd-preview\">\n<p class=\"text-muted small\" style=\"margin-bottom:10px\">Preview: this page and the sample below update as you change the settings. Click Save to keep them.</p>\n<div class=\"form-grid-container\"><div class=\"form-grid\">\n<div class=\"grid-heading-row\"><div class=\"grid-row\"><div class=\"data-row row\">\n<div class=\"row-index col col-xs-1\"><span>No.</span></div>\n<div class=\"col grid-static-col col-xs-5\"><div class=\"static-area ellipsis reqd\">Item Code</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis reqd\">Quantity</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">Rate (QAR)</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">Amount (QAR)</div></div>\n</div></div></div>\n<div class=\"grid-body\"><div class=\"rows\">\n<div class=\"grid-row\"><div class=\"data-row row\">\n<div class=\"row-index col col-xs-1\"><span>1</span></div>\n<div class=\"col grid-static-col col-xs-5 bold\"><div class=\"static-area ellipsis\"><a>L44648-TIMKEN-TAT</a></div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">25</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">QAR 30.00</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">QAR 750.00</div></div>\n</div></div>\n<div class=\"grid-row\"><div class=\"data-row row\">\n<div class=\"row-index col col-xs-1\"><span>2</span></div>\n<div class=\"col grid-static-col col-xs-5 bold\"><div class=\"static-area ellipsis\"><a>6311/C3-OTC</a></div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">4</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">QAR 185.00</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">QAR 740.00</div></div>\n</div></div>\n</div></div>\n</div></div>\n<div style=\"margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center\">\n<span class=\"indicator-pill gray\">Draft</span>\n<span class=\"indicator-pill blue\">To Deliver</span>\n<span class=\"indicator-pill orange\">Overdue</span>\n<span class=\"indicator-pill green\">Paid</span>\n<span class=\"indicator-pill red\">Cancelled</span>\n<span style=\"flex:1\"></span>\n<button type=\"button\" class=\"btn btn-default btn-sm\">Cancel</button>\n<button type=\"button\" class=\"btn btn-primary btn-sm\">Save</button>\n</div>\n</div>"
   }
  ],
  "issingle": 1,
  "links": [],
- "modified": "2026-12-06 10:50:00.000000",
+ "modified": "2026-12-06 12:00:00.000000",
  "modified_by": "Administrator",
  "module": "Compact Desk",
  "name": "Compact Desk Settings",

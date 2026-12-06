@@ -1,0 +1,745 @@
+/* ===== Compact Desk: Fiori-style themes =====
+   Palettes are chosen by .cd-theme-<name> plus Frappe's data-theme
+   (light/dark). The rules below only apply while body has .cd-on, which
+   compact_desk.bundle.js sets in light mode, and in dark mode when the
+   "Use theme in dark mode" setting is ticked.
+
+   Font: SAP's "72" typeface is used only if it is already installed on
+   the user's computer; otherwise Arial/Helvetica (SAP's own fallback). */
+
+/* ---------- Palettes ---------- */
+[data-theme="light"] body.cd-theme-horizon {
+    --cdt-font: "72", "72full", Arial, Helvetica, sans-serif;
+    --cdt-brand: #0070f2;
+    --cdt-brand-hover: #0064d9;
+    --cdt-shell-bg: #ffffff;
+    --cdt-shell-text: #1d2d3e;
+    --cdt-shell-border: #d9d9d9;
+    --cdt-search-bg: #eff1f2;
+    --cdt-search-text: #1d2d3e;
+    --cdt-page-bg: #f5f6f7;
+    --cdt-card-bg: #ffffff;
+    --cdt-card-radius: 12px;
+    --cdt-card-shadow: 0 0 0.125rem rgba(34, 53, 72, 0.15), 0 0.125rem 0.5rem rgba(34, 53, 72, 0.15);
+    --cdt-text: #1d2d3e;
+    --cdt-label: #556b82;
+    --cdt-input-bg: #ffffff;
+    --cdt-input-border: #556b81;
+    --cdt-input-hover: #0064d9;
+    --cdt-input-radius: 4px;
+    --cdt-readonly-bg: #eff1f2;
+    --cdt-focus-outline: 2px solid #0032a5;
+    --cdt-required: #aa0808;
+    --cdt-divider: #e5e5e5;
+    --cdt-table-head-bg: #f5f6f7;
+    --cdt-btn-bg: #ffffff;
+    --cdt-btn-text: #0064d9;
+    --cdt-btn-border: #bcc3ca;
+    --cdt-btn-radius: 8px;
+    --cdt-table-radius: 8px;
+    --cdt-table-border: #e5e5e5;
+    --cdt-table-head-text: #1d2d3e;
+    --cdt-table-head-line: #a8b2bd;
+    --cdt-row-hover: #eaecee;
+    --cdt-row-selected: #ebf8ff;
+    --cdt-sidebar-bg: #ffffff;
+    --cdt-nav-text: #1d2d3e;
+    --cdt-nav-active-bg: #ebf8ff;
+    --cdt-nav-active-text: #0064d9;
+    --cdt-nav-indicator: 0px;
+    --cdt-on-brand: #ffffff;
+    --cdt-nav-label: #556b82;
+    --cdt-nav-hover: #eaecee;
+    --cdt-nav-divider: #e5e5e5;
+    --cdt-pos-fg: #256f3a;
+    --cdt-pos-bg: #f5fae5;
+    --cdt-crit-fg: #aa5808;
+    --cdt-crit-bg: #fff8d6;
+    --cdt-neg-fg: #aa0808;
+    --cdt-neg-bg: #ffeaf4;
+    --cdt-info-fg: #0064d9;
+    --cdt-info-bg: #e1f4ff;
+    --cdt-neu-fg: #556b82;
+    --cdt-neu-bg: #eff1f2;
+}
+
+[data-theme="light"] body.cd-theme-quartz {
+    --cdt-font: "72", "72full", Arial, Helvetica, sans-serif;
+    --cdt-brand: #0a6ed1;
+    --cdt-brand-hover: #0854a0;
+    --cdt-shell-bg: #354a5f;
+    --cdt-shell-text: #ffffff;
+    --cdt-shell-border: #354a5f;
+    --cdt-search-bg: rgba(255, 255, 255, 0.14);
+    --cdt-search-text: #ffffff;
+    --cdt-page-bg: #f7f7f7;
+    --cdt-card-bg: #ffffff;
+    --cdt-card-radius: 4px;
+    --cdt-card-shadow: 0 0 0 0.0625rem rgba(0, 0, 0, 0.15);
+    --cdt-text: #32363a;
+    --cdt-label: #6a6d70;
+    --cdt-input-bg: #ffffff;
+    --cdt-input-border: #89919a;
+    --cdt-input-hover: #0854a0;
+    --cdt-input-radius: 2px;
+    --cdt-readonly-bg: #f2f2f2;
+    --cdt-focus-outline: 1px dotted #32363a;
+    --cdt-required: #bb0000;
+    --cdt-divider: #d9d9d9;
+    --cdt-table-head-bg: #f2f2f2;
+    --cdt-btn-bg: #ffffff;
+    --cdt-btn-text: #0a6ed1;
+    --cdt-btn-border: #0a6ed1;
+    --cdt-btn-radius: 4px;
+    --cdt-table-radius: 0px;
+    --cdt-table-border: #e5e5e5;
+    --cdt-table-head-text: #32363a;
+    --cdt-table-head-line: #d9d9d9;
+    --cdt-row-hover: #f5f5f5;
+    --cdt-row-selected: #e5f0fa;
+    --cdt-sidebar-bg: #ffffff;
+    --cdt-nav-text: #32363a;
+    --cdt-nav-active-bg: #e5f0fa;
+    --cdt-nav-active-text: #0854a0;
+    --cdt-nav-indicator: 3px;
+    --cdt-on-brand: #ffffff;
+    --cdt-nav-label: #6a6d70;
+    --cdt-nav-hover: #f5f5f5;
+    --cdt-nav-divider: #d9d9d9;
+    --cdt-pos-fg: #107e3e;
+    --cdt-pos-bg: #f1fdf6;
+    --cdt-crit-fg: #b45600;
+    --cdt-crit-bg: #fef7f1;
+    --cdt-neg-fg: #bb0000;
+    --cdt-neg-bg: #ffebeb;
+    --cdt-info-fg: #0a6ed1;
+    --cdt-info-bg: #f5faff;
+    --cdt-neu-fg: #6a6d70;
+    --cdt-neu-bg: #f4f4f4;
+}
+
+/* ---------- Dark palettes ---------- */
+[data-theme="dark"] body.cd-theme-horizon {
+    --cdt-font: "72", "72full", Arial, Helvetica, sans-serif;
+    --cdt-brand: #4db1ff;
+    --cdt-brand-hover: #75c3ff;
+    --cdt-on-brand: #12171c;
+    --cdt-shell-bg: #12171c;
+    --cdt-shell-text: #eaecee;
+    --cdt-shell-border: #2e3943;
+    --cdt-search-bg: #23292f;
+    --cdt-search-text: #eaecee;
+    --cdt-page-bg: #12171c;
+    --cdt-card-bg: #1d232a;
+    --cdt-card-radius: 12px;
+    --cdt-card-shadow: 0 0 0.125rem rgba(0, 0, 0, 0.5), 0 0.125rem 0.5rem rgba(0, 0, 0, 0.4);
+    --cdt-text: #eaecee;
+    --cdt-label: #a9b4be;
+    --cdt-input-bg: #29313a;
+    --cdt-input-border: #8396a8;
+    --cdt-input-hover: #a6cfff;
+    --cdt-input-radius: 4px;
+    --cdt-readonly-bg: #232a31;
+    --cdt-focus-outline: 2px solid #a6cfff;
+    --cdt-required: #ff8888;
+    --cdt-divider: #2e3943;
+    --cdt-table-head-bg: #1d232a;
+    --cdt-btn-bg: #1d232a;
+    --cdt-btn-text: #a6cfff;
+    --cdt-btn-border: #6a7a8a;
+    --cdt-btn-radius: 8px;
+    --cdt-table-radius: 8px;
+    --cdt-table-border: #2e3943;
+    --cdt-table-head-text: #eaecee;
+    --cdt-table-head-line: #5b6977;
+    --cdt-row-hover: #23292f;
+    --cdt-row-selected: #13304d;
+    --cdt-sidebar-bg: #1d232a;
+    --cdt-nav-text: #eaecee;
+    --cdt-nav-label: #a9b4be;
+    --cdt-nav-hover: #23292f;
+    --cdt-nav-divider: #2e3943;
+    --cdt-nav-active-bg: #13304d;
+    --cdt-nav-active-text: #a6cfff;
+    --cdt-nav-indicator: 0px;
+    --cdt-pos-fg: #97dd40;
+    --cdt-pos-bg: #1f3313;
+    --cdt-crit-fg: #ffdf72;
+    --cdt-crit-bg: #3d2f08;
+    --cdt-neg-fg: #ff8888;
+    --cdt-neg-bg: #3d1515;
+    --cdt-info-fg: #8cc8ff;
+    --cdt-info-bg: #10324f;
+    --cdt-neu-fg: #a9b4be;
+    --cdt-neu-bg: #29313a;
+}
+
+[data-theme="dark"] body.cd-theme-quartz {
+    --cdt-font: "72", "72full", Arial, Helvetica, sans-serif;
+    --cdt-brand: #91c8f6;
+    --cdt-brand-hover: #b5daf9;
+    --cdt-on-brand: #1c2228;
+    --cdt-shell-bg: #29313a;
+    --cdt-shell-text: #fafafa;
+    --cdt-shell-border: #29313a;
+    --cdt-search-bg: rgba(255, 255, 255, 0.1);
+    --cdt-search-text: #fafafa;
+    --cdt-page-bg: #1c2228;
+    --cdt-card-bg: #29313a;
+    --cdt-card-radius: 4px;
+    --cdt-card-shadow: 0 0 0 0.0625rem rgba(0, 0, 0, 0.4);
+    --cdt-text: #fafafa;
+    --cdt-label: #d3d7d9;
+    --cdt-input-bg: #29313a;
+    --cdt-input-border: #8696a9;
+    --cdt-input-hover: #91c8f6;
+    --cdt-input-radius: 2px;
+    --cdt-readonly-bg: #232a31;
+    --cdt-focus-outline: 1px dotted #fafafa;
+    --cdt-required: #ff8888;
+    --cdt-divider: #3f4c5a;
+    --cdt-table-head-bg: #23292f;
+    --cdt-btn-bg: #29313a;
+    --cdt-btn-text: #91c8f6;
+    --cdt-btn-border: #91c8f6;
+    --cdt-btn-radius: 4px;
+    --cdt-table-radius: 0px;
+    --cdt-table-border: #3f4c5a;
+    --cdt-table-head-text: #fafafa;
+    --cdt-table-head-line: #687c91;
+    --cdt-row-hover: #2f3943;
+    --cdt-row-selected: #1c3a57;
+    --cdt-sidebar-bg: #29313a;
+    --cdt-nav-text: #fafafa;
+    --cdt-nav-label: #d3d7d9;
+    --cdt-nav-hover: #2f3943;
+    --cdt-nav-divider: #3f4c5a;
+    --cdt-nav-active-bg: #1c3a57;
+    --cdt-nav-active-text: #91c8f6;
+    --cdt-nav-indicator: 3px;
+    --cdt-pos-fg: #8dd0a0;
+    --cdt-pos-bg: #1e3a2b;
+    --cdt-crit-fg: #ffb05c;
+    --cdt-crit-bg: #3d2a14;
+    --cdt-neg-fg: #ff8888;
+    --cdt-neg-bg: #3d1515;
+    --cdt-info-fg: #91c8f6;
+    --cdt-info-bg: #1c3a57;
+    --cdt-neu-fg: #d3d7d9;
+    --cdt-neu-bg: #333c46;
+}
+
+/* ---------- Map onto Frappe's own variables ---------- */
+body.cd-on {
+    --font-stack: var(--cdt-font);
+    --primary: var(--cdt-brand);
+    --primary-color: var(--cdt-brand);
+    --btn-primary: var(--cdt-brand);
+    --bg-color: var(--cdt-page-bg);
+    --fg-color: var(--cdt-card-bg);
+    --navbar-bg: var(--cdt-shell-bg);
+    --text-color: var(--cdt-text);
+    --heading-color: var(--cdt-text);
+    --text-muted: var(--cdt-label);
+    --control-bg: var(--cdt-input-bg);
+    --border-color: var(--cdt-divider);
+
+    font-family: var(--cdt-font);
+    color: var(--cdt-text);
+    background-color: var(--cdt-page-bg);
+}
+
+body.cd-on input,
+body.cd-on select,
+body.cd-on textarea,
+body.cd-on button,
+body.cd-on .ql-editor {
+    font-family: var(--cdt-font);
+}
+
+/* ---------- Shell bar (top navbar) ---------- */
+body.cd-on .navbar {
+    background: var(--cdt-shell-bg) !important;
+    border-bottom: 1px solid var(--cdt-shell-border);
+    box-shadow: 0 2px 4px rgba(34, 53, 72, 0.08);
+    --icon-stroke: var(--cdt-shell-text);
+}
+
+body.cd-on .navbar .navbar-brand,
+body.cd-on .navbar .nav-link,
+body.cd-on .navbar .dropdown-toggle,
+body.cd-on .navbar .navbar-breadcrumbs a,
+body.cd-on .navbar .navbar-breadcrumbs li::before {
+    color: var(--cdt-shell-text) !important;
+}
+
+body.cd-on .navbar .search-bar .form-control,
+body.cd-on .navbar .search-bar input {
+    background: var(--cdt-search-bg);
+    color: var(--cdt-search-text);
+    border: none;
+    border-radius: 18px;
+}
+
+body.cd-on .navbar .search-bar input::placeholder {
+    color: var(--cdt-search-text);
+    opacity: 0.7;
+}
+
+/* ---------- Page and form card ---------- */
+body.cd-on .page-container,
+body.cd-on .page-head,
+body.cd-on .layout-main {
+    background-color: var(--cdt-page-bg);
+}
+
+body.cd-on .page-head .title-text {
+    color: var(--cdt-text);
+    font-weight: 700;
+}
+
+body.cd-on .layout-main-section,
+body.cd-on .form-page {
+    background: var(--cdt-card-bg);
+    border: none;
+    border-radius: var(--cdt-card-radius);
+    box-shadow: var(--cdt-card-shadow);
+}
+
+/* ---------- Tabs (Fiori icon tab bar style) ---------- */
+body.cd-on .form-tabs-list {
+    background: var(--cdt-card-bg);
+    border-bottom: 1px solid var(--cdt-divider);
+    border-radius: var(--cdt-card-radius) var(--cdt-card-radius) 0 0;
+}
+
+body.cd-on .form-tabs .nav-link {
+    color: var(--cdt-text);
+    border-bottom: 3px solid transparent;
+}
+
+body.cd-on .form-tabs .nav-link:hover {
+    color: var(--cdt-brand);
+}
+
+body.cd-on .form-tabs .nav-link.active {
+    color: var(--cdt-brand);
+    font-weight: 700;
+    border-bottom: 3px solid var(--cdt-brand);
+}
+
+/* ---------- Sections ---------- */
+body.cd-on .form-section {
+    border-top-color: var(--cdt-divider);
+}
+
+body.cd-on .form-section .section-head {
+    color: var(--cdt-text);
+    font-weight: 700;
+    font-size: calc(var(--cd-font-size, 13px) + 3px);
+}
+
+/* ---------- Labels ---------- */
+body.cd-on .form-layout .control-label,
+body.cd-on .form-layout .checkbox label {
+    color: var(--cdt-label);
+    font-weight: 400;
+}
+
+body.cd-on .form-layout .control-label.reqd::after {
+    color: var(--cdt-required);
+}
+
+/* ---------- Input fields ---------- */
+body.cd-on .form-layout .form-control {
+    background-color: var(--cdt-input-bg);
+    color: var(--cdt-text);
+    border: 1px solid var(--cdt-input-border);
+    border-radius: var(--cdt-input-radius);
+    box-shadow: none;
+}
+
+body.cd-on .form-layout .form-control:hover {
+    border-color: var(--cdt-input-hover);
+}
+
+body.cd-on .form-layout .form-control:focus {
+    border-color: var(--cdt-brand);
+    outline: var(--cdt-focus-outline);
+    outline-offset: 1px;
+    box-shadow: none;
+}
+
+/* Read-only / display values */
+body.cd-on .form-layout .like-disabled-input,
+body.cd-on .form-layout .form-control[disabled],
+body.cd-on .form-layout .form-control[readonly] {
+    background-color: var(--cdt-readonly-bg);
+    color: var(--cdt-text);
+    border: 1px solid transparent;
+    border-radius: var(--cdt-input-radius);
+}
+
+body.cd-on .form-layout .control-value a,
+body.cd-on .form-layout .like-disabled-input a {
+    color: var(--cdt-brand);
+}
+
+/* Text editor */
+body.cd-on .form-layout .ql-toolbar.ql-snow {
+    border-color: var(--cdt-input-border);
+    border-radius: var(--cdt-input-radius) var(--cdt-input-radius) 0 0;
+    background: var(--cdt-page-bg);
+}
+
+body.cd-on .form-layout .ql-container.ql-snow {
+    border-color: var(--cdt-input-border);
+    border-radius: 0 0 var(--cdt-input-radius) var(--cdt-input-radius);
+    background: var(--cdt-input-bg);
+}
+
+/* Checkboxes */
+body.cd-on .form-layout input[type="checkbox"] {
+    accent-color: var(--cdt-brand);
+    border-color: var(--cdt-input-border);
+}
+
+body.cd-on .form-layout input[type="checkbox"]:checked {
+    background-color: var(--cdt-brand);
+    border-color: var(--cdt-brand);
+}
+
+/* ---------- Child tables (Fiori table style) ---------- */
+body.cd-on .form-grid {
+    --table-border-color: var(--cdt-table-border);
+    --radius-md: var(--cdt-table-radius);
+    --radius: var(--cdt-table-radius);
+    background-color: var(--cdt-card-bg);
+    border-color: var(--cdt-table-border);
+}
+
+/* Header row */
+body.cd-on .form-grid .grid-heading-row {
+    border-bottom: 1px solid var(--cdt-table-head-line);
+}
+
+body.cd-on .form-grid .grid-heading-row .grid-row,
+body.cd-on .form-grid .grid-heading-row .grid-static-col,
+body.cd-on .form-grid .grid-heading-row .row-check,
+body.cd-on .form-grid .grid-heading-row .row-index,
+body.cd-on .form-grid .grid-heading-row .col {
+    background-color: var(--cdt-table-head-bg);
+    color: var(--cdt-table-head-text);
+    font-weight: 700;
+}
+
+body.cd-on .form-grid .grid-heading-row .static-area.reqd::after {
+    color: var(--cdt-required);
+}
+
+/* Body rows */
+body.cd-on .form-grid .grid-body .data-row {
+    color: var(--cdt-text);
+}
+
+body.cd-on .form-grid .grid-body .row-index {
+    color: var(--cdt-label);
+}
+
+body.cd-on .form-grid .grid-body .grid-static-col a {
+    color: var(--cdt-brand);
+}
+
+/* Hover */
+body.cd-on .form-grid .grid-body .grid-row:not(.grid-row-open) .data-row:not(.editable-row):hover .grid-static-col,
+body.cd-on .form-grid .grid-body .grid-row:not(.grid-row-open) .data-row:not(.editable-row):hover .row-check,
+body.cd-on .form-grid .grid-body .grid-row:not(.grid-row-open) .data-row:not(.editable-row):hover .row-index,
+body.cd-on .form-grid .grid-body .grid-row:not(.grid-row-open) .data-row:not(.editable-row):hover .col:last-child {
+    background-color: var(--cdt-row-hover);
+}
+
+/* Ticked (selected) rows */
+body.cd-on .form-grid .grid-body .grid-row:has(.grid-row-check:checked) .data-row > * {
+    background-color: var(--cdt-row-selected);
+}
+
+body.cd-on .form-grid .grid-row-check:checked {
+    background-color: var(--cdt-brand);
+    border-color: var(--cdt-brand);
+}
+
+/* ---------- Buttons ---------- */
+body.cd-on .btn {
+    border-radius: var(--cdt-btn-radius);
+    font-family: var(--cdt-font);
+}
+
+body.cd-on .btn-primary {
+    background-color: var(--cdt-brand);
+    border: 1px solid var(--cdt-brand);
+    color: var(--cdt-on-brand);
+}
+
+body.cd-on .btn-primary:hover,
+body.cd-on .btn-primary:focus {
+    background-color: var(--cdt-brand-hover);
+    border-color: var(--cdt-brand-hover);
+    color: var(--cdt-on-brand);
+}
+
+body.cd-on .btn-default,
+body.cd-on .btn-secondary {
+    background-color: var(--cdt-btn-bg);
+    border: 1px solid var(--cdt-btn-border);
+    color: var(--cdt-btn-text);
+    --icon-stroke: var(--cdt-btn-text);
+}
+
+body.cd-on .btn-default:hover,
+body.cd-on .btn-secondary:hover {
+    background-color: var(--cdt-page-bg);
+    color: var(--cdt-btn-text);
+}
+
+/* ---------- Sidebar (Fiori side navigation style) ---------- */
+body.cd-on {
+    --desk-sidebar-bg: var(--cdt-sidebar-bg);
+}
+
+body.cd-on .body-sidebar,
+body.cd-on .desk-sidebar {
+    background: var(--cdt-sidebar-bg);
+    border-right: 1px solid var(--cdt-nav-divider);
+}
+
+body.cd-on .body-sidebar .standard-sidebar-item .item-anchor,
+body.cd-on .desk-sidebar .standard-sidebar-item .item-anchor {
+    color: var(--cdt-nav-text);
+}
+
+body.cd-on .body-sidebar .section-break,
+body.cd-on .body-sidebar .section-break .sidebar-item-label {
+    color: var(--cdt-nav-label) !important;
+    font-weight: 700;
+}
+
+body.cd-on .body-sidebar .standard-sidebar-item:not(.active-sidebar):has(a:not(.section-break)):hover,
+body.cd-on .desk-sidebar .standard-sidebar-item:not(.selected):hover {
+    background: var(--cdt-nav-hover);
+    border-radius: var(--cdt-input-radius);
+}
+
+body.cd-on .body-sidebar .standard-sidebar-item.active-sidebar,
+body.cd-on .desk-sidebar .standard-sidebar-item.selected {
+    background: var(--cdt-nav-active-bg);
+    box-shadow: inset var(--cdt-nav-indicator) 0 0 0 var(--cdt-nav-active-text);
+    border-radius: var(--cdt-input-radius);
+}
+
+body.cd-on .body-sidebar .standard-sidebar-item.active-sidebar .item-anchor,
+body.cd-on .desk-sidebar .standard-sidebar-item.selected .item-anchor {
+    color: var(--cdt-nav-active-text);
+}
+
+body.cd-on .body-sidebar .standard-sidebar-item.active-sidebar .sidebar-item-label,
+body.cd-on .desk-sidebar .standard-sidebar-item.selected .sidebar-item-label {
+    font-weight: 700;
+}
+
+body.cd-on .body-sidebar .indent + .nested-container {
+    border-left-color: var(--cdt-nav-divider);
+}
+
+body.cd-on .body-sidebar .divider {
+    border-top-color: var(--cdt-nav-divider);
+}
+
+/* ---------- Status colours (Fiori semantic colours) ---------- */
+body.cd-on {
+    --bg-green: var(--cdt-pos-bg);
+    --text-on-green: var(--cdt-pos-fg);
+    --bg-orange: var(--cdt-crit-bg);
+    --text-on-orange: var(--cdt-crit-fg);
+    --bg-yellow: var(--cdt-crit-bg);
+    --text-on-yellow: var(--cdt-crit-fg);
+    --bg-amber: var(--cdt-crit-bg);
+    --text-on-amber: var(--cdt-crit-fg);
+    --bg-red: var(--cdt-neg-bg);
+    --text-on-red: var(--cdt-neg-fg);
+    --bg-blue: var(--cdt-info-bg);
+    --text-on-blue: var(--cdt-info-fg);
+    --bg-cyan: var(--cdt-info-bg);
+    --text-on-cyan: var(--cdt-info-fg);
+    --bg-light-blue: var(--cdt-info-bg);
+    --text-on-light-blue: var(--cdt-info-fg);
+    --bg-gray: var(--cdt-neu-bg);
+    --text-on-gray: var(--cdt-neu-fg);
+    --bg-grey: var(--cdt-neu-bg);
+    --text-on-grey: var(--cdt-neu-fg);
+    --bg-darkgrey: var(--cdt-neu-bg);
+    --text-on-darkgrey: var(--cdt-neu-fg);
+}
+
+body.cd-on .es-badge[data-theme="green"] {
+    --c-fill: var(--cdt-pos-bg);
+    --c-fg: var(--cdt-pos-fg);
+    --c-line: var(--cdt-pos-fg);
+    --c-solid-bg: var(--cdt-pos-fg);
+    --c-solid-fg: var(--cdt-pos-bg);
+}
+
+body.cd-on .es-badge:is([data-theme="amber"], [data-theme="orange"], [data-theme="yellow"]) {
+    --c-fill: var(--cdt-crit-bg);
+    --c-fg: var(--cdt-crit-fg);
+    --c-line: var(--cdt-crit-fg);
+    --c-solid-bg: var(--cdt-crit-fg);
+    --c-solid-fg: var(--cdt-crit-bg);
+}
+
+body.cd-on .es-badge[data-theme="red"] {
+    --c-fill: var(--cdt-neg-bg);
+    --c-fg: var(--cdt-neg-fg);
+    --c-line: var(--cdt-neg-fg);
+    --c-solid-bg: var(--cdt-neg-fg);
+    --c-solid-fg: var(--cdt-neg-bg);
+}
+
+body.cd-on .es-badge:is([data-theme="blue"], [data-theme="cyan"], [data-theme="light-blue"]) {
+    --c-fill: var(--cdt-info-bg);
+    --c-fg: var(--cdt-info-fg);
+    --c-line: var(--cdt-info-fg);
+    --c-solid-bg: var(--cdt-info-fg);
+    --c-solid-fg: var(--cdt-info-bg);
+}
+
+body.cd-on .es-badge:is(:not([data-theme]), [data-theme="gray"], [data-theme="grey"], [data-theme="darkgrey"]) {
+    --c-fill: var(--cdt-neu-bg);
+    --c-fg: var(--cdt-neu-fg);
+    --c-line: var(--cdt-neu-fg);
+    --c-solid-bg: var(--cdt-neu-fg);
+    --c-solid-fg: var(--cdt-neu-bg);
+}
+
+/* ---------- List view ---------- */
+body.cd-on.cd-lists .frappe-list {
+    --highlight-color: var(--cdt-row-hover);
+    --subtle-fg: var(--cdt-table-head-bg);
+}
+
+body.cd-on.cd-lists .frappe-list .list-row-head {
+    background-color: var(--cdt-table-head-bg);
+    border-bottom: 1px solid var(--cdt-table-head-line);
+    border-radius: var(--cdt-table-radius) var(--cdt-table-radius) 0 0;
+    color: var(--cdt-table-head-text);
+    font-weight: 700;
+}
+
+body.cd-on.cd-lists .frappe-list .list-row-head .level-right {
+    background-color: var(--cdt-table-head-bg);
+}
+
+body.cd-on.cd-lists .frappe-list .list-row-head .list-subject,
+body.cd-on.cd-lists .frappe-list .list-row-head .list-row-col {
+    color: var(--cdt-table-head-text);
+    font-weight: 700;
+}
+
+body.cd-on.cd-lists .frappe-list .list-row {
+    border-bottom-color: var(--cdt-table-border);
+    color: var(--cdt-text);
+}
+
+body.cd-on.cd-lists .frappe-list .list-row-col a {
+    color: var(--cdt-text);
+}
+
+body.cd-on.cd-lists .frappe-list .list-subject a {
+    color: var(--cdt-brand);
+    font-weight: 600;
+}
+
+body.cd-on.cd-lists .frappe-list .list-row-container:has(.list-row-checkbox:checked),
+body.cd-on.cd-lists .frappe-list .list-row-container:has(.list-row-checkbox:checked) .level-right {
+    background-color: var(--cdt-row-selected);
+}
+
+body.cd-on.cd-lists .frappe-list input[type="checkbox"]:checked {
+    background-color: var(--cdt-brand);
+    border-color: var(--cdt-brand);
+}
+
+/* ---------- Report view (datatable) ---------- */
+body.cd-on.cd-lists .datatable {
+    --dt-primary-color: var(--cdt-brand);
+    --dt-light-bg: var(--cdt-row-hover);
+    --dt-cell-bg: var(--cdt-card-bg);
+    --dt-border-color: var(--cdt-table-border);
+    --dt-header-cell-bg: var(--cdt-table-head-bg);
+    --dt-selection-highlight-color: var(--cdt-row-selected);
+    --dt-text-color: var(--cdt-text);
+}
+
+body.cd-on.cd-lists .datatable .dt-header .dt-row-header,
+body.cd-on.cd-lists .datatable .dt-header .dt-cell--header .dt-cell__content {
+    background-color: var(--cdt-table-head-bg);
+    color: var(--cdt-table-head-text) !important;
+    font-weight: 700;
+}
+
+body.cd-on.cd-lists .datatable .dt-header .dt-row-header .dt-cell--header {
+    border-bottom: 1px solid var(--cdt-table-head-line);
+}
+
+body.cd-on.cd-lists .datatable .dt-body .dt-row:hover .dt-cell {
+    background-color: var(--cdt-row-hover);
+}
+
+body.cd-on.cd-lists .datatable .dt-cell a {
+    color: var(--cdt-brand);
+}
+
+/* ---------- Workspace pages (Fiori tile style) ---------- */
+body.cd-on.cd-workspace .widget-group .widget-group-title {
+    color: var(--cdt-text);
+    font-weight: 700;
+}
+
+body.cd-on.cd-workspace .widget:is(.shortcut-widget-box, .number-widget-box, .dashboard-widget-box) {
+    background-color: var(--cdt-card-bg);
+    border: 1px solid transparent;
+    border-radius: var(--cdt-card-radius);
+    box-shadow: var(--cdt-card-shadow);
+    transition: box-shadow 150ms ease, border-color 150ms ease;
+}
+
+body.cd-on.cd-workspace .widget:is(.shortcut-widget-box, .number-widget-box):hover {
+    border-color: var(--cdt-brand);
+    --icon-stroke: var(--cdt-brand);
+}
+
+body.cd-on.cd-workspace .widget.shortcut-widget-box .widget-label .widget-title {
+    color: var(--cdt-text);
+    font-weight: 600;
+}
+
+body.cd-on.cd-workspace .widget.shortcut-widget-box:hover .widget-label .widget-title {
+    color: var(--cdt-brand);
+}
+
+body.cd-on.cd-workspace .widget.number-widget-box .widget-head .widget-title,
+body.cd-on.cd-workspace .widget.dashboard-widget-box .widget-head .widget-title {
+    color: var(--cdt-label);
+}
+
+body.cd-on.cd-workspace .widget.links-widget-box .widget-head .widget-label .widget-title {
+    color: var(--cdt-text);
+    font-weight: 700;
+}
+
+body.cd-on.cd-workspace .widget.links-widget-box .link-item {
+    color: var(--cdt-brand);
+}
+
+body.cd-on.cd-workspace .widget.links-widget-box .link-item:hover {
+    color: var(--cdt-brand-hover);
+}

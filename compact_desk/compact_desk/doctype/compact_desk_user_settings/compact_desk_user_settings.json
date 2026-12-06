@@ -1,0 +1,143 @@
+{
+ "actions": [],
+ "autoname": "field:user",
+ "creation": "2026-12-06 08:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "intro_html",
+  "column_break_user",
+  "theme",
+  "inline_labels",
+  "sizes_section",
+  "font_size",
+  "field_gap",
+  "control_height",
+  "column_break_1",
+  "row_height",
+  "label_width",
+  "section_padding",
+  "preview_section",
+  "preview_html"
+ ],
+ "fields": [
+  {
+   "default": "__user",
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "read_only_depends_on": "eval:!frappe.user.has_role('System Manager')",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "intro_html",
+   "fieldtype": "HTML",
+   "options": "<p class=\"text-muted small\">Leave a field empty to use the company setting from Compact Desk Settings. Changes apply only to you.</p>"
+  },
+  {
+   "fieldname": "column_break_user",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Empty = company theme",
+   "fieldname": "theme",
+   "fieldtype": "Select",
+   "label": "Colour Theme",
+   "options": "\nStandard\nHorizon\nQuartz Light\nCustom"
+  },
+  {
+   "default": "Company Default",
+   "fieldname": "inline_labels",
+   "fieldtype": "Select",
+   "label": "Labels Beside Fields",
+   "options": "Company Default\nOn\nOff"
+  },
+  {
+   "description": "0 or empty = company setting",
+   "fieldname": "sizes_section",
+   "fieldtype": "Section Break",
+   "label": "Sizes"
+  },
+  {
+   "fieldname": "font_size",
+   "fieldtype": "Int",
+   "label": "Font Size (px)"
+  },
+  {
+   "fieldname": "field_gap",
+   "fieldtype": "Int",
+   "label": "Gap Between Fields (px)"
+  },
+  {
+   "fieldname": "control_height",
+   "fieldtype": "Int",
+   "label": "Field Height (px)"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "row_height",
+   "fieldtype": "Int",
+   "label": "Table Row Height (px)"
+  },
+  {
+   "fieldname": "label_width",
+   "fieldtype": "Int",
+   "label": "Label Width (% of column)"
+  },
+  {
+   "fieldname": "section_padding",
+   "fieldtype": "Int",
+   "label": "Section Padding (px)"
+  },
+  {
+   "fieldname": "preview_section",
+   "fieldtype": "Section Break",
+   "label": "Preview"
+  },
+  {
+   "fieldname": "preview_html",
+   "fieldtype": "HTML",
+   "options": "<div class=\"cd-preview\">\n<p class=\"text-muted small\" style=\"margin-bottom:10px\">Preview: this page and the sample below update as you change the settings. Click Save to keep them.</p>\n<div class=\"form-grid-container\"><div class=\"form-grid\">\n<div class=\"grid-heading-row\"><div class=\"grid-row\"><div class=\"data-row row\">\n<div class=\"row-index col col-xs-1\"><span>No.</span></div>\n<div class=\"col grid-static-col col-xs-5\"><div class=\"static-area ellipsis reqd\">Item Code</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis reqd\">Quantity</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">Rate (QAR)</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">Amount (QAR)</div></div>\n</div></div></div>\n<div class=\"grid-body\"><div class=\"rows\">\n<div class=\"grid-row\"><div class=\"data-row row\">\n<div class=\"row-index col col-xs-1\"><span>1</span></div>\n<div class=\"col grid-static-col col-xs-5 bold\"><div class=\"static-area ellipsis\"><a>L44648-TIMKEN-TAT</a></div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">25</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">QAR 30.00</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">QAR 750.00</div></div>\n</div></div>\n<div class=\"grid-row\"><div class=\"data-row row\">\n<div class=\"row-index col col-xs-1\"><span>2</span></div>\n<div class=\"col grid-static-col col-xs-5 bold\"><div class=\"static-area ellipsis\"><a>6311/C3-OTC</a></div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">4</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">QAR 185.00</div></div>\n<div class=\"col grid-static-col col-xs-2 text-right\"><div class=\"static-area ellipsis\">QAR 740.00</div></div>\n</div></div>\n</div></div>\n</div></div>\n<div style=\"margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center\">\n<span class=\"indicator-pill gray\">Draft</span>\n<span class=\"indicator-pill blue\">To Deliver</span>\n<span class=\"indicator-pill orange\">Overdue</span>\n<span class=\"indicator-pill green\">Paid</span>\n<span class=\"indicator-pill red\">Cancelled</span>\n<span style=\"flex:1\"></span>\n<button type=\"button\" class=\"btn btn-default btn-sm\">Cancel</button>\n<button type=\"button\" class=\"btn btn-primary btn-sm\">Save</button>\n</div>\n</div>"
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-06 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Compact Desk",
+ "name": "Compact Desk User Settings",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "if_owner": 1,
+   "read": 1,
+   "role": "All",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "user",
+ "track_changes": 1
+}

@@ -358,3 +358,21 @@ body.cd-compact .form-layout .form-section .form-section-description {
     margin-bottom: 4px;
     font-size: var(--cd-font-size);
 }
+
+/* ---------- Buttons and checkbox labels inside forms ---------- */
+body.cd-compact .form-layout .btn,
+body.cd-compact .form-layout .frappe-control[data-fieldtype="Button"] .btn {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .form-layout .frappe-control[data-fieldtype="Button"] .btn {
+    height: auto;
+    min-height: calc(var(--cd-control-height) - 2px);
+    padding: 3px 10px;
+    line-height: 1.4;
+}
+
+body.cd-compact .form-layout .frappe-control[data-fieldtype="Check"] .label-area,
+body.cd-compact .form-layout .frappe-control[data-fieldtype="Check"] .disp-area {
+    font-size: var(--cd-font-size);
+}

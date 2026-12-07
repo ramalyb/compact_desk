@@ -801,3 +801,26 @@ body.cd-on .form-links .document-link .open-notification {
 body.cd-on .form-links .document-link .open-notification:hover {
     filter: brightness(0.92);
 }
+
+/* ---------- List / report filter bar: same input look as forms ---------- */
+body.cd-on .page-form .form-control {
+    background-color: var(--cdt-input-bg);
+    color: var(--cdt-text);
+    border: 1px solid var(--cdt-input-border);
+    border-radius: var(--cdt-input-radius);
+    box-shadow: none;
+}
+
+body.cd-on .page-form .form-control:hover {
+    border-color: var(--cdt-input-hover);
+}
+
+body.cd-on .page-form .form-control:focus {
+    border-color: var(--cdt-brand);
+    outline: var(--cdt-focus-outline);
+    outline-offset: 1px;
+}
+
+body.cd-on .page-form .form-control::placeholder {
+    color: var(--cdt-label);
+}

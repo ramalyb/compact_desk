@@ -484,3 +484,43 @@ body.cd-compact .form-sidebar .sidebar-menu .modified-by br,
 body.cd-compact .form-sidebar .sidebar-menu .created-by br {
     display: none;
 }
+
+/* ---------- List / report filter bar (ID, Customer, Status... Filter, Sort) ---------- */
+body.cd-compact .page-form {
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+body.cd-compact .page-form .form-group {
+    margin: 4px 0;
+}
+
+body.cd-compact .page-form .form-control,
+body.cd-compact .page-form .btn,
+body.cd-compact .page-form .sort-selector-group,
+body.cd-compact .page-form .filter-selector,
+body.cd-compact .page-form .awesomplete ul li {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .page-form input.form-control,
+body.cd-compact .page-form select.form-control {
+    height: var(--cd-control-height);
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+body.cd-compact .page-form .btn {
+    height: var(--cd-control-height);
+    min-height: 0;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+body.cd-compact .page-form .form-control::placeholder {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .page-form .control-input .select-icon {
+    top: calc((var(--cd-control-height) - 12px) / 2);
+}

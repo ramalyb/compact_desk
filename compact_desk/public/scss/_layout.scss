@@ -327,3 +327,34 @@ body.cd-compact .comment-box .comment-input-container,
 body.cd-compact .comment-box .ql-editor {
     font-size: var(--cd-font-size);
 }
+
+/* ---------- Section headers and collapsible sections ---------- */
+body.cd-compact .form-layout .form-section .section-head {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    font-size: calc(var(--cd-font-size) + 2px);
+}
+
+body.cd-compact .form-layout .form-section .section-head.collapsed {
+    margin-bottom: 0;
+}
+
+/* A closed section is just its header line */
+body.cd-compact .form-layout .form-section:has(> .section-head.collapsed) {
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+body.cd-compact .form-layout .form-section .section-body {
+    padding-top: 2px;
+}
+
+body.cd-compact .form-layout .form-section > .section-body:first-child {
+    padding-top: 6px;
+    margin-top: 0;
+}
+
+body.cd-compact .form-layout .form-section .form-section-description {
+    margin-bottom: 4px;
+    font-size: var(--cd-font-size);
+}

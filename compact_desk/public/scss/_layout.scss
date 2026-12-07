@@ -287,3 +287,43 @@ body.cd-compact .form-links .document-link .open-notification::after {
     font-weight: 600;
     margin-left: 4px;
 }
+
+/* ---------- Activity timeline and comments (form footer) ---------- */
+body.cd-compact .new-timeline {
+    --timeline-item-bottom-margin: 2px;
+    padding-top: 6px;
+}
+
+body.cd-compact .new-timeline .timeline-actions {
+    min-height: 0;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+body.cd-compact .new-timeline .timeline-actions h4,
+body.cd-compact .comment-box .comment-title {
+    font-size: calc(var(--cd-font-size) + 2px);
+    font-weight: 700;
+}
+
+body.cd-compact .new-timeline .activity-title,
+body.cd-compact .new-timeline .timeline-item,
+body.cd-compact .new-timeline .timeline-item b {
+    font-size: var(--cd-font-size);
+    line-height: 1.4;
+}
+
+body.cd-compact .new-timeline .timeline-item .timeline-content {
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+body.cd-compact .new-timeline .timeline-item .timeline-content.frappe-card {
+    margin-top: 6px;
+    margin-bottom: 6px;
+}
+
+body.cd-compact .comment-box .comment-input-container,
+body.cd-compact .comment-box .ql-editor {
+    font-size: var(--cd-font-size);
+}

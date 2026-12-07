@@ -376,3 +376,87 @@ body.cd-compact .form-layout .frappe-control[data-fieldtype="Check"] .label-area
 body.cd-compact .form-layout .frappe-control[data-fieldtype="Check"] .disp-area {
     font-size: var(--cd-font-size);
 }
+
+/* ---------- Form sidebar (Assign, Attachments, Tags, Share...) ---------- */
+body.cd-compact {
+    --form-sidebar-width: 220px;
+}
+
+body.cd-compact .layout-side-section {
+    min-width: var(--form-sidebar-width);
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .form-sidebar .sidebar-section {
+    padding: 6px 10px 0;
+}
+
+body.cd-compact .form-sidebar .sidebar-section.border-bottom {
+    padding-bottom: 6px;
+}
+
+body.cd-compact .form-sidebar .sidebar-meta-details .form-title-text,
+body.cd-compact .form-sidebar .sidebar-meta-details .form-title-text .bold {
+    font-size: calc(var(--cd-font-size) + 1px);
+}
+
+body.cd-compact .form-sidebar .form-sidebar-items,
+body.cd-compact .form-sidebar .form-sidebar-label,
+body.cd-compact .form-sidebar .form-sidebar-items a,
+body.cd-compact .form-sidebar .sidebar-menu {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .form-sidebar .form-sidebar-items {
+    min-height: 24px;
+}
+
+body.cd-compact .form-sidebar .form-sidebar-items .btn {
+    height: 22px;
+    width: 22px;
+    padding: 0;
+    min-height: 0;
+}
+
+body.cd-compact .form-sidebar .user-actions {
+    gap: 4px;
+    padding: 6px 10px;
+}
+
+body.cd-compact .form-sidebar .user-actions .user-actions-list {
+    gap: 2px;
+}
+
+body.cd-compact .form-sidebar .user-actions .user-action-link {
+    padding: 2px 6px;
+}
+
+/* "Last Edited By You · yesterday" on one line */
+body.cd-compact .form-sidebar .sidebar-menu {
+    margin-bottom: 6px;
+}
+
+body.cd-compact .form-sidebar .sidebar-menu li {
+    margin-bottom: 4px;
+    line-height: 1.4;
+}
+
+body.cd-compact .form-sidebar .sidebar-section .modified-by .frappe-timestamp,
+body.cd-compact .form-sidebar .sidebar-section .created-by .frappe-timestamp {
+    display: inline;
+    margin-top: 0;
+}
+
+body.cd-compact .form-sidebar .sidebar-section .modified-by .frappe-timestamp::before,
+body.cd-compact .form-sidebar .sidebar-section .created-by .frappe-timestamp::before {
+    content: "· ";
+}
+
+body.cd-compact .form-sidebar .sidebar-section.text-muted.pt-3 {
+    padding-top: 8px !important;
+}
+
+body.cd-compact .form-sidebar .sidebar-menu .modified-by br,
+body.cd-compact .form-sidebar .sidebar-menu .created-by br {
+    display: none;
+}

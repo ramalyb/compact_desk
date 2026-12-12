@@ -824,3 +824,50 @@ body.cd-on .page-form .form-control:focus {
 body.cd-on .page-form .form-control::placeholder {
     color: var(--cdt-label);
 }
+
+/* ---------- Embedded lists: Fiori table look ---------- */
+body.cd-on .embedded-list .embedded-list-title {
+    color: var(--cdt-text);
+    font-weight: 700;
+}
+
+body.cd-on .embedded-list .embedded-list-description {
+    color: var(--cdt-label);
+}
+
+body.cd-on .embedded-list .embedded-list-table-wrap {
+    background-color: var(--cdt-card-bg);
+    border-color: var(--cdt-table-border);
+    border-radius: var(--cdt-table-radius);
+    --radius-5: var(--cdt-table-radius);
+}
+
+body.cd-on .embedded-list table.embedded-list-table {
+    color: var(--cdt-text);
+}
+
+body.cd-on .embedded-list table.embedded-list-table thead tr {
+    background: var(--cdt-table-head-bg);
+}
+
+body.cd-on .embedded-list table.embedded-list-table th {
+    color: var(--cdt-table-head-text);
+    font-weight: 700;
+    border-bottom-color: var(--cdt-table-head-line);
+}
+
+body.cd-on .embedded-list table.embedded-list-table td {
+    border-bottom-color: var(--cdt-table-border);
+}
+
+body.cd-on .embedded-list table.embedded-list-table tbody tr:hover {
+    background: var(--cdt-row-hover);
+}
+
+body.cd-on .embedded-list table.embedded-list-table .embedded-list-index {
+    color: var(--cdt-label);
+}
+
+body.cd-on .embedded-list table.embedded-list-table a {
+    color: var(--cdt-brand);
+}

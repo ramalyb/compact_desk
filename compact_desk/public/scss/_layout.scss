@@ -524,3 +524,47 @@ body.cd-compact .page-form .form-control::placeholder {
 body.cd-compact .page-form .control-input .select-icon {
     top: calc((var(--cd-control-height) - 12px) / 2);
 }
+
+/* ---------- Embedded lists (e.g. Item > Pricing > Item Prices) ---------- */
+body.cd-compact .embedded-list .embedded-list-title {
+    font-size: calc(var(--cd-font-size) + 2px);
+}
+
+body.cd-compact .embedded-list .embedded-list-description,
+body.cd-compact .embedded-list .embedded-list-error,
+body.cd-compact .embedded-list .embedded-list-more .embedded-list-count,
+body.cd-compact .embedded-list .btn {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .embedded-list .embedded-list-header-actions .btn {
+    height: auto;
+    min-height: calc(var(--cd-control-height) - 2px);
+    padding: 3px 10px;
+}
+
+body.cd-compact .embedded-list table.embedded-list-table {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .embedded-list table.embedded-list-table th {
+    height: var(--cd-row-height);
+    padding: 0 8px;
+}
+
+body.cd-compact .embedded-list table.embedded-list-table td {
+    height: var(--cd-row-height);
+    padding: 0 8px;
+}
+
+body.cd-compact .embedded-list table.embedded-list-table .embedded-list-index {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .embedded-list table.embedded-list-table :is(.es-badge, .indicator-pill) {
+    font-size: calc(var(--cd-font-size) - 1px);
+}
+
+body.cd-compact .embedded-list .embedded-list-table-wrap {
+    margin-bottom: 8px;
+}

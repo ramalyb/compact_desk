@@ -690,3 +690,51 @@ body.cd-compact .page-form .frappe-control select.form-control {
     padding-top: 0;
     padding-bottom: 0;
 }
+
+/* ---------- Stock levels list (Item > Inventory / dashboard) ---------- */
+body.cd-compact .dashboard-list-item {
+    font-size: var(--cd-font-size);
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+body.cd-compact .dashboard-list-item > .row > [class*="col-"] {
+    display: flex;
+    align-items: center;
+    min-height: var(--cd-row-height);
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    line-height: 1.35;
+}
+
+body.cd-compact .dashboard-list-item > .row > .text-right {
+    justify-content: flex-end;
+    gap: 6px;
+}
+
+body.cd-compact .dashboard-list-item .btn {
+    font-size: calc(var(--cd-font-size) - 1px);
+    height: auto;
+    min-height: 0;
+    padding: 2px 8px;
+    line-height: 1.4;
+    margin-left: 0 !important;
+}
+
+body.cd-compact .dashboard-list-item .inline-graph {
+    width: 100%;
+}
+
+body.cd-compact .dashboard-list-item .inline-graph .inline-graph-half {
+    height: calc(var(--cd-row-height) - 6px);
+}
+
+body.cd-compact .dashboard-list-item .inline-graph .inline-graph-count {
+    font-size: calc(var(--cd-font-size) - 2px);
+}
+
+body.cd-compact .dashboard-list-item .inline-graph .inline-graph-bar-inner {
+    height: 5px;
+}

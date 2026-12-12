@@ -927,3 +927,30 @@ body.cd-on .link-preview-popover .preview-value {
 body.cd-on .link-preview-popover hr {
     border-top-color: var(--cdt-divider);
 }
+
+/* ---------- Stock levels list colours ---------- */
+body.cd-on .dashboard-list-item {
+    color: var(--cdt-text);
+    border-bottom-color: var(--cdt-table-border);
+}
+
+body.cd-on .dashboard-list-item:hover {
+    background-color: var(--cdt-row-hover);
+}
+
+body.cd-on .dashboard-list-item a {
+    color: var(--cdt-brand);
+}
+
+body.cd-on .dashboard-list-item .inline-graph .inline-graph-count {
+    color: var(--cdt-label);
+}
+
+body.cd-on .dashboard-list-item .inline-graph .inline-graph-bar-inner {
+    background-color: var(--cdt-crit-fg);
+    border-radius: 3px;
+}
+
+body.cd-on .dashboard-list-item .inline-graph .inline-graph-bar-inner.dark {
+    background-color: var(--cdt-brand);
+}

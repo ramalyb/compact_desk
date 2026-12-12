@@ -954,3 +954,26 @@ body.cd-on .dashboard-list-item .inline-graph .inline-graph-bar-inner {
 body.cd-on .dashboard-list-item .inline-graph .inline-graph-bar-inner.dark {
     background-color: var(--cdt-brand);
 }
+
+/* ---------- Frappe v16 buttons (.es-button): theme colours ----------
+   Only buttons without their own colour (data-theme) are changed, so red
+   "danger" buttons and other coloured ones keep their meaning. */
+body.cd-on .es-button:not([data-theme]) {
+    --bt-fill-bg: var(--cdt-btn-bg);
+    --bt-fill-bg-hover: var(--cdt-row-hover);
+    --bt-fill-bg-active: var(--cdt-row-selected);
+    --bt-fg: var(--cdt-btn-text);
+    --bt-border: var(--cdt-btn-border);
+    --bt-border-hover: var(--cdt-brand);
+    --bt-outline-bg-active: var(--cdt-row-selected);
+    --bt-solid-bg: var(--cdt-brand);
+    --bt-solid-bg-hover: var(--cdt-brand-hover);
+    --bt-solid-bg-active: var(--cdt-brand-hover);
+    --bt-solid-fg: var(--cdt-on-brand);
+    font-family: var(--cdt-font);
+    border-radius: var(--cdt-btn-radius);
+}
+
+body.cd-on .es-button:not([data-theme]):is(:not([data-variant]), [data-variant="subtle"]) {
+    border-color: var(--cdt-btn-border);
+}

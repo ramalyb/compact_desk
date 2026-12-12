@@ -738,3 +738,33 @@ body.cd-compact .dashboard-list-item .inline-graph .inline-graph-count {
 body.cd-compact .dashboard-list-item .inline-graph .inline-graph-bar-inner {
     height: 5px;
 }
+
+/* ---------- Frappe v16 buttons (.es-button) inside forms, tables and lists ----------
+   v16 builds many buttons with its own component instead of Bootstrap's .btn,
+   so they need their own size rules. */
+body.cd-compact :is(.form-layout, .embedded-list, .page-form) .es-button:not([data-size="lg"]):not([data-icon-button="true"]) {
+    --es-bt-h: calc(var(--cd-control-height) - 4px);
+    font-size: var(--cd-font-size);
+    padding-inline: 8px;
+}
+
+body.cd-compact :is(.form-layout, .embedded-list, .page-form) .es-button[data-icon-button="true"] {
+    --es-bt-h: calc(var(--cd-control-height) - 4px);
+}
+
+/* Child table footer (Add row, Download, Upload...): match the table text */
+body.cd-compact .form-layout .grid-footer {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+body.cd-compact .form-layout .grid-footer .es-button,
+body.cd-compact .form-layout .grid-footer .btn {
+    --es-bt-h: 24px;
+    height: 24px;
+    min-height: 0;
+    font-size: var(--cd-font-size);
+    padding-inline: 8px;
+    padding-top: 0;
+    padding-bottom: 0;
+}

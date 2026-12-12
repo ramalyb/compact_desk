@@ -909,3 +909,19 @@ body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .frap
 body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .frappe-control[data-fieldtype="Check"] .checkbox {
     margin-bottom: 2px;
 }
+
+/* ---------- Numbers right-aligned (Currency, Float, Int, Percent) ----------
+   Read-only values and input boxes, so amounts line up by their last digit. */
+body.cd-compact .form-layout .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) :is(input.form-control, .like-disabled-input, .control-value) {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+body.cd-compact .form-layout .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) .like-disabled-input {
+    justify-content: flex-end;
+}
+
+/* plain-text submitted values sit flush right with a little room */
+body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) .like-disabled-input {
+    padding-right: 8px;
+}

@@ -796,3 +796,28 @@ body.cd-compact .modal .modal-footer :is(.es-button, .btn) {
     padding-bottom: 0;
     padding-inline: 12px;
 }
+
+/* ---------- Open sections: less white space ----------
+   Header sits close to its fields, and the section ends soon after
+   the last field. "Section Padding" still sets the outer spacing. */
+body.cd-compact .form-layout .form-section:has(> .section-head:not(.collapsed)) {
+    padding-top: calc(var(--cd-section-padding) / 2);
+    padding-bottom: calc(var(--cd-section-padding) / 2);
+}
+
+body.cd-compact .form-layout .form-section .section-head:not(.collapsed) {
+    margin-bottom: 0;
+    padding-bottom: 2px;
+}
+
+body.cd-compact .form-layout .form-section .section-head + .section-body {
+    padding-top: 0;
+}
+
+body.cd-compact .form-layout .form-section .section-body .form-column > form > .frappe-control:last-child .form-group {
+    margin-bottom: 0;
+}
+
+body.cd-compact .form-layout .form-section .section-body .form-column {
+    padding-bottom: 0;
+}

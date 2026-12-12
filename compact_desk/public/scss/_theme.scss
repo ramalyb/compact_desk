@@ -903,3 +903,27 @@ body.cd-on .form-message.red {
 body.cd-on .form-message a {
     color: var(--cdt-brand);
 }
+
+/* ---------- Link preview pop-up colours ---------- */
+body.cd-on .link-preview-popover {
+    background-color: var(--cdt-card-bg);
+    border: 1px solid var(--cdt-divider);
+    border-radius: var(--cdt-card-radius);
+    box-shadow: var(--cdt-card-shadow);
+}
+
+body.cd-on .link-preview-popover .preview-name a {
+    color: var(--cdt-brand);
+}
+
+body.cd-on .link-preview-popover .preview-label {
+    color: var(--cdt-label) !important;
+}
+
+body.cd-on .link-preview-popover .preview-value {
+    color: var(--cdt-text);
+}
+
+body.cd-on .link-preview-popover hr {
+    border-top-color: var(--cdt-divider);
+}

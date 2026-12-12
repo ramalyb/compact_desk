@@ -588,3 +588,88 @@ body.cd-compact .form-message .close-message {
     padding-top: 4px;
     padding-right: 8px;
 }
+
+/* ---------- Link preview pop-up (hover over a linked record) ----------
+   SAP "quick view" style: small avatar beside the name, fields as
+   label | value rows instead of stacked blocks. */
+body.cd-compact .link-preview-popover {
+    max-width: 380px;
+}
+
+body.cd-compact .link-preview-popover .popover-content {
+    padding: 10px 14px;
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .link-preview-popover .popover-content .preview-header {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+body.cd-compact .link-preview-popover .popover-content .preview-image {
+    margin-bottom: 0;
+    flex: 0 0 auto;
+}
+
+body.cd-compact .link-preview-popover .popover-content .preview-image .avatar {
+    width: 32px;
+    height: 32px;
+}
+
+body.cd-compact .link-preview-popover .popover-content .preview-image .avatar .standard-image {
+    font-size: calc(var(--cd-font-size) + 1px);
+}
+
+body.cd-compact .link-preview-popover .popover-content .preview-name {
+    font-size: calc(var(--cd-font-size) + 1px);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+body.cd-compact .link-preview-popover .popover-content .preview-title:not(:empty) {
+    margin-top: 0;
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .link-preview-popover .popover-content hr {
+    margin: 8px 0;
+}
+
+body.cd-compact .link-preview-popover .popover-content .popover-body .preview-table {
+    max-width: 350px;
+    min-width: 240px;
+    padding-bottom: 0;
+}
+
+body.cd-compact .link-preview-popover .popover-content .popover-body .preview-table .preview-field {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    column-gap: 10px;
+    align-items: baseline;
+}
+
+body.cd-compact .link-preview-popover .popover-content .popover-body .preview-table .preview-field:not(:last-child) {
+    margin-bottom: 4px;
+}
+
+body.cd-compact .link-preview-popover .popover-content .popover-body .preview-table .preview-field .preview-label {
+    padding-bottom: 0;
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .link-preview-popover .popover-content .popover-body .preview-table .preview-field .preview-value {
+    font-size: var(--cd-font-size);
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+body.cd-compact .link-preview-popover .preview-value :is(p, div, .ql-editor) {
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+}
+
+body.cd-compact .link-preview-popover .preview-value p + p {
+    margin-top: 1px;
+}

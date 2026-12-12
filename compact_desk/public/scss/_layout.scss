@@ -673,3 +673,20 @@ body.cd-compact .link-preview-popover .preview-value :is(p, div, .ql-editor) {
 body.cd-compact .link-preview-popover .preview-value p + p {
     margin-top: 1px;
 }
+
+/* Filter bar: catch every control type (Select, Data with options,
+   Phone/Email, Autocomplete...), some of which set their own size */
+body.cd-compact .page-form .frappe-control :is(input, select, textarea, .form-control, .control-value, .like-disabled-input, .awesomplete input),
+body.cd-compact .page-form .frappe-control select option {
+    font-size: var(--cd-font-size) !important;
+}
+
+body.cd-compact .page-form .frappe-control :is(input, textarea, .form-control)::placeholder {
+    font-size: var(--cd-font-size) !important;
+}
+
+body.cd-compact .page-form .frappe-control select.form-control {
+    line-height: 1.2;
+    padding-top: 0;
+    padding-bottom: 0;
+}

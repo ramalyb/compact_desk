@@ -821,3 +821,61 @@ body.cd-compact .form-layout .form-section .section-body .form-column > form > .
 body.cd-compact .form-layout .form-section .section-body .form-column {
     padding-bottom: 0;
 }
+
+/* ---------- Page header buttons (Create, Update Items, Cancel, < > ...) ---------- */
+body.cd-compact .page-head :is(.page-actions, .standard-actions) :is(.es-button, .btn) {
+    --es-bt-h: calc(var(--cd-control-height) - 2px);
+    --es-bt-icon: 14px;
+    height: calc(var(--cd-control-height) - 2px);
+    min-height: 0;
+    font-size: var(--cd-font-size);
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+body.cd-compact .page-head :is(.page-actions, .standard-actions) :is(.es-button, .btn):not([data-icon-button="true"]):not(.icon-btn) {
+    padding-inline: 10px;
+}
+
+body.cd-compact .page-head :is(.page-actions, .standard-actions) :is(.es-button[data-icon-button="true"], .btn.icon-btn) {
+    width: calc(var(--cd-control-height) - 2px);
+    padding-inline: 0;
+}
+
+body.cd-compact .page-head :is(.page-actions, .standard-actions) {
+    gap: 6px;
+}
+
+/* ---------- Drop-down menus (Create, Actions, ... menus everywhere) ---------- */
+body.cd-compact .es-menu__item,
+body.cd-compact .dropdown-menu,
+body.cd-compact .dropdown-menu .dropdown-item {
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .es-menu__item {
+    padding: 5px 8px;
+    line-height: 1.35;
+}
+
+body.cd-compact .es-menu__group {
+    padding: 4px;
+    gap: 1px;
+}
+
+body.cd-compact .es-menu__group-label {
+    font-size: calc(var(--cd-font-size) - 1px);
+    padding: 4px 8px;
+}
+
+body.cd-compact .dropdown-menu {
+    --dropdown-padding: 5px 8px;
+}
+
+body.cd-compact .dropdown-menu .dropdown-item {
+    line-height: 1.35;
+}
+
+body.cd-compact .dropdown-menu .dropdown-header {
+    font-size: calc(var(--cd-font-size) - 1px);
+}

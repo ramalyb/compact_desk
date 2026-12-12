@@ -871,3 +871,35 @@ body.cd-on .embedded-list table.embedded-list-table .embedded-list-index {
 body.cd-on .embedded-list table.embedded-list-table a {
     color: var(--cdt-brand);
 }
+
+/* ---------- Form messages: Fiori message strip colours ---------- */
+body.cd-on .form-message {
+    color: var(--cdt-text);
+    border: 0;
+    border-left: 3px solid transparent;
+    border-radius: 0;
+}
+
+body.cd-on .form-message.blue {
+    background: var(--cdt-info-bg);
+    border-left-color: var(--cdt-info-fg);
+}
+
+body.cd-on .form-message.green {
+    background: var(--cdt-pos-bg);
+    border-left-color: var(--cdt-pos-fg);
+}
+
+body.cd-on .form-message:is(.yellow, .orange) {
+    background: var(--cdt-crit-bg);
+    border-left-color: var(--cdt-crit-fg);
+}
+
+body.cd-on .form-message.red {
+    background: var(--cdt-neg-bg);
+    border-left-color: var(--cdt-neg-fg);
+}
+
+body.cd-on .form-message a {
+    color: var(--cdt-brand);
+}

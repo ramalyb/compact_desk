@@ -568,3 +568,23 @@ body.cd-compact .embedded-list table.embedded-list-table :is(.es-badge, .indicat
 body.cd-compact .embedded-list .embedded-list-table-wrap {
     margin-bottom: 8px;
 }
+
+/* ---------- Form messages / intro strips (e.g. "Import Shipments - ...: Delivered") ---------- */
+body.cd-compact .form-message {
+    font-size: var(--cd-font-size);
+    line-height: 1.4;
+    padding: 5px 10px;
+}
+
+body.cd-compact .form-message :is(a, b, strong, span, p, div) {
+    font-size: inherit;
+}
+
+body.cd-compact .form-message p {
+    margin-bottom: 0;
+}
+
+body.cd-compact .form-message .close-message {
+    padding-top: 4px;
+    padding-right: 8px;
+}

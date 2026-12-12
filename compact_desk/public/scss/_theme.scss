@@ -977,3 +977,8 @@ body.cd-on .es-button:not([data-theme]) {
 body.cd-on .es-button:not([data-theme]):is(:not([data-variant]), [data-variant="subtle"]) {
     border-color: var(--cdt-btn-border);
 }
+
+/* ---------- Pop-up windows: title colour ---------- */
+body.cd-on .modal .modal-header .modal-title {
+    color: var(--cdt-text);
+}

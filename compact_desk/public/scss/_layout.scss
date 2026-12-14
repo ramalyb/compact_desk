@@ -990,14 +990,14 @@ body.cd-compact .form-layout :is(.address-box, .contact-box) :is(.es-badge, .ind
     font-size: calc(var(--cd-font-size) - 1px);
 }
 
-/* Submitted documents: keep right-aligned numbers close to their label.
-   Without a box around them, values flush to the far edge of a wide column
-   look detached ("1" floating on its own). A fixed-width slot keeps the
-   digits aligned with each other but near the label. */
-body.cd-plain-submitted.cd-inline :is(.submitted-form, .cancelled-form) .form-layout .form-column > form > .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) .form-group > .control-input-wrapper {
-    flex: 0 1 170px;
-}
-
-body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .form-column > form > .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) .like-disabled-input {
+/* Submitted documents: numbers start at the same edge as every other value.
+   With no box around them, right-aligned numbers drift away from their label
+   and out of line with text values beside them (QAR / 1). In plain-text
+   mode all values share one left edge, like SAP's display mode.
+   Drafts keep numbers right-aligned inside their input boxes. */
+body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) :is(.like-disabled-input, .control-value) {
+    text-align: left;
+    justify-content: flex-start;
+    padding-right: 0;
     font-weight: 600;
 }

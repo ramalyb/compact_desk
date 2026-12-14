@@ -989,3 +989,15 @@ body.cd-compact .form-layout :is(.address-box, .contact-box) .card-menu-btn {
 body.cd-compact .form-layout :is(.address-box, .contact-box) :is(.es-badge, .indicator-pill) {
     font-size: calc(var(--cd-font-size) - 1px);
 }
+
+/* Submitted documents: keep right-aligned numbers close to their label.
+   Without a box around them, values flush to the far edge of a wide column
+   look detached ("1" floating on its own). A fixed-width slot keeps the
+   digits aligned with each other but near the label. */
+body.cd-plain-submitted.cd-inline :is(.submitted-form, .cancelled-form) .form-layout .form-column > form > .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) .form-group > .control-input-wrapper {
+    flex: 0 1 170px;
+}
+
+body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .form-column > form > .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) .like-disabled-input {
+    font-weight: 600;
+}

@@ -982,3 +982,37 @@ body.cd-on .es-button:not([data-theme]):is(:not([data-variant]), [data-variant="
 body.cd-on .modal .modal-header .modal-title {
     color: var(--cdt-text);
 }
+
+/* ---------- Address & Contact cards colours ---------- */
+body.cd-on .form-layout :is(.address-box, .contact-box) {
+    background-color: var(--cdt-card-bg);
+    border-color: var(--cdt-divider);
+    border-radius: var(--cdt-input-radius);
+    transition: border-color 120ms ease;
+}
+
+body.cd-on .form-layout :is(.address-box, .contact-box):hover {
+    border-color: var(--cdt-brand);
+}
+
+body.cd-on .form-layout :is(.address-box, .contact-box) .box-header > span {
+    color: var(--cdt-text) !important;
+    font-weight: 700;
+}
+
+body.cd-on .form-layout :is(.address-box, .contact-box) .box-subtitle {
+    color: var(--cdt-label) !important;
+}
+
+body.cd-on .form-layout :is(.address-box, .contact-box) :is(.address-display, .contact-line) {
+    color: var(--cdt-text) !important;
+}
+
+body.cd-on .form-layout .contact-box .contact-line a {
+    color: var(--cdt-brand);
+}
+
+body.cd-on .form-layout .contact-box .contact-line svg.icon {
+    color: var(--cdt-label);
+    --icon-stroke: var(--cdt-label);
+}

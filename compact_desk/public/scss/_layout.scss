@@ -925,3 +925,67 @@ body.cd-compact .form-layout .frappe-control:is([data-fieldtype="Currency"], [da
 body.cd-plain-submitted :is(.submitted-form, .cancelled-form) .form-layout .frappe-control:is([data-fieldtype="Currency"], [data-fieldtype="Float"], [data-fieldtype="Int"], [data-fieldtype="Percent"]) .like-disabled-input {
     padding-right: 8px;
 }
+
+/* ---------- Address & Contact cards (Opportunity, Customer, Supplier, Lead...) ----------
+   Smaller text and padding, and cards flow side by side in a grid
+   instead of one long column. */
+body.cd-compact .form-layout :is(:has(> .address-box), :has(> .contact-box)) {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 6px;
+    align-items: start;
+}
+
+body.cd-compact .form-layout :is(:has(> .address-box), :has(> .contact-box)) > :not(.address-box):not(.contact-box) {
+    grid-column: 1 / -1;
+}
+
+body.cd-compact .form-layout .card-list-actions {
+    margin-bottom: 0;
+}
+
+body.cd-compact .form-layout :is(.address-box, .contact-box) {
+    padding: 8px 10px;
+    margin-bottom: 0;
+    font-size: var(--cd-font-size);
+}
+
+body.cd-compact .form-layout :is(.address-box, .contact-box) .box-header {
+    margin-bottom: 2px;
+    gap: 6px;
+}
+
+body.cd-compact .form-layout :is(.address-box, .contact-box) .box-header > span {
+    font-size: calc(var(--cd-font-size) + 1px);
+}
+
+body.cd-compact .form-layout :is(.address-box, .contact-box) .box-subtitle {
+    margin-top: 0;
+    margin-bottom: 4px;
+    font-size: calc(var(--cd-font-size) - 1px);
+}
+
+body.cd-compact .form-layout :is(.address-box, .contact-box) :is(.address-display, .contact-line) {
+    font-size: var(--cd-font-size);
+    line-height: 1.4;
+}
+
+body.cd-compact .form-layout .contact-box .contact-line {
+    margin-bottom: 1px;
+    gap: 6px;
+}
+
+body.cd-compact .form-layout .contact-box .contact-line svg.icon {
+    width: 13px;
+    height: 13px;
+}
+
+body.cd-compact .form-layout :is(.address-box, .contact-box) .card-menu-btn {
+    --es-bt-h: 22px;
+    top: 4px;
+    inset-inline-end: 4px;
+}
+
+body.cd-compact .form-layout :is(.address-box, .contact-box) :is(.es-badge, .indicator-pill) {
+    font-size: calc(var(--cd-font-size) - 1px);
+}
